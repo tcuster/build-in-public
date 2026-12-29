@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 640" width="400" height="640">
+<!-- Mumu (Amamiya Amu), work, side, stand, neutral. Twin Star Codes character kit. -->
+<defs><clipPath id="tomiface" clipPathUnits="userSpaceOnUse"><ellipse cx="128" cy="124" rx="54" ry="56"/></clipPath>
+<clipPath id="tomiface34" clipPathUnits="userSpaceOnUse"><ellipse cx="130.4" cy="124" rx="51.6" ry="56"/></clipPath>
+<pattern id="tweed" width="8" height="8" patternUnits="userSpaceOnUse">
+<rect x="1" y="1" width="2" height="1" fill="#FFFFFF" opacity="0.7"/>
+<rect x="5" y="4" width="1" height="2" fill="#C9677F"/>
+<rect x="2" y="6" width="2" height="1" fill="#F6D2DB"/>
+<rect x="6" y="0" width="1" height="1" fill="#8E4A5E" opacity="0.6"/>
+</pattern>
+<pattern id="knit" width="10" height="10" patternUnits="userSpaceOnUse">
+<path d="M0 5 Q2.5 1 5 5 Q7.5 1 10 5" stroke="#8EAD86" stroke-width="1.2" fill="none" opacity="0.8"/>
+</pattern></defs>
+<path d="M196 400 L192 586" stroke="#2E2B34" stroke-width="36" stroke-linecap="round"/>
+<path d="M208 400 L214 586" stroke="#3B3842" stroke-width="36" stroke-linecap="round"/>
+<path d="M172 390 L234 390 L230 430 L176 430 Z" fill="#3B3842"/>
+<ellipse cx="200" cy="594" rx="24" ry="10" fill="#1E1A24" />
+<ellipse cx="224" cy="596" rx="26" ry="10" fill="#1E1A24" />
+<ellipse cx="228" cy="592" rx="14" ry="4" fill="#3A3342" opacity="0.7"/>
+<path d="M176 238 C176 224 188 218 204 218 C222 218 230 228 232 244 L238 394 Q204 404 168 394 Z" fill="#26232B"/>
+<path d="M214 220 L230 240 L222 252 Z" fill="#FFFFFF"/>
+<path d="M212 222 L226 256 L232 312 L220 312 L208 252 Z" fill="#3B3842"/>
+<path d="M232 312 L236 396" stroke="#4A4652" stroke-width="2" stroke-linecap="round" fill="none" />
+<g transform="translate(72 28)"><circle cx="96" cy="62" r="24" fill="#1E1A24" />
+<path d="M82 56 C88 46 104 44 112 52" fill="none" stroke="#3A3342" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M86 46 L60 28" stroke="#B8B8C0" stroke-width="3" stroke-linecap="round" fill="none" />
+<circle cx="58" cy="27" r="5" fill="#C94F5E" />
+<circle cx="66" cy="34" r="2.5" fill="#FFFFFF" />
+<rect x="108" y="160" width="28" height="34" rx="8" fill="#F2D3BD"/>
+<ellipse cx="124" cy="122" rx="48" ry="56" fill="#F8DCC6" />
+<path d="M168 120 Q180 134 170 142 Q166 140 166 130 Z" fill="#F8DCC6"/>
+<path d="M76 116 C76 78 100 62 128 62 C152 62 172 76 176 104 C162 92 146 88 132 92 Q116 96 102 112 Q92 124 90 142 C80 134 76 126 76 116 Z" fill="#1E1A24"/>
+<ellipse cx="110" cy="138" rx="7" ry="10" fill="#F2D3BD" />
+<circle cx="110" cy="150" r="2.5" fill="#B8B8C0" />
+<path d="M144 110 Q152 106 160 109" fill="none" stroke="#1E1A24" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M147 130 Q154 121 160 129" fill="none" stroke="#1E1A24" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M149 123 L145 120" stroke="#1E1A24" stroke-width="2" stroke-linecap="round" fill="none" />
+<ellipse cx="146" cy="149" rx="7" ry="4" fill="#F29E98" opacity="0.6"/>
+<path d="M152 153 Q158 158 165 151" fill="none" stroke="#B5566A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<path d="M200 242 L196 318 L204 388" stroke="#4A4652" stroke-width="28" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M200 242 L196 318 L204 388" stroke="#26232B" stroke-width="24" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M193.9 379.1 L211.8 377" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" fill="none" />
+<circle cx="204" cy="388" r="11" fill="#F8DCC6" />
+</svg>

@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+<!-- Mori Mori (Yeon Seo-yeon) bust, weekend, embarrassed. Twin Star Codes character kit. -->
+<defs><clipPath id="tomiface" clipPathUnits="userSpaceOnUse"><ellipse cx="128" cy="124" rx="54" ry="56"/></clipPath>
+<clipPath id="tomiface34" clipPathUnits="userSpaceOnUse"><ellipse cx="130.4" cy="124" rx="51.6" ry="56"/></clipPath>
+<pattern id="tweed" width="8" height="8" patternUnits="userSpaceOnUse">
+<rect x="1" y="1" width="2" height="1" fill="#FFFFFF" opacity="0.7"/>
+<rect x="5" y="4" width="1" height="2" fill="#C9677F"/>
+<rect x="2" y="6" width="2" height="1" fill="#F6D2DB"/>
+<rect x="6" y="0" width="1" height="1" fill="#8E4A5E" opacity="0.6"/>
+</pattern>
+<pattern id="knit" width="10" height="10" patternUnits="userSpaceOnUse">
+<path d="M0 5 Q2.5 1 5 5 Q7.5 1 10 5" stroke="#8EAD86" stroke-width="1.2" fill="none" opacity="0.8"/>
+</pattern></defs>
+<defs><clipPath id="tomiface" clipPathUnits="userSpaceOnUse"><ellipse cx="128" cy="124" rx="54" ry="56"/></clipPath>
+<clipPath id="tomiface34" clipPathUnits="userSpaceOnUse"><ellipse cx="130.4" cy="124" rx="51.6" ry="56"/></clipPath>
+<pattern id="tweed" width="8" height="8" patternUnits="userSpaceOnUse">
+<rect x="1" y="1" width="2" height="1" fill="#FFFFFF" opacity="0.7"/>
+<rect x="5" y="4" width="1" height="2" fill="#C9677F"/>
+<rect x="2" y="6" width="2" height="1" fill="#F6D2DB"/>
+<rect x="6" y="0" width="1" height="1" fill="#8E4A5E" opacity="0.6"/>
+</pattern>
+<pattern id="knit" width="10" height="10" patternUnits="userSpaceOnUse">
+<path d="M0 5 Q2.5 1 5 5 Q7.5 1 10 5" stroke="#8EAD86" stroke-width="1.2" fill="none" opacity="0.8"/>
+</pattern></defs>
+<path d="M70 120 C70 70 98 50 128 50 C158 50 186 70 186 120 L190 172 C176 180 160 178 152 170 L104 170 C96 178 80 180 66 172 Z" fill="#2B2233"/>
+<rect x="115" y="160" width="26" height="34" rx="8" fill="#EBBD9F"/>
+<path d="M44 256 C48 206 86 186 128 186 C170 186 208 206 212 256 Z" fill="#A8C3A0"/>
+<path d="M104 188 Q128 204 152 188 Q150 198 128 202 Q106 198 104 188 Z" fill="#92B08A"/>
+<path d="M60 230 L62 256" stroke="#8EAD86" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.7"/>
+<path d="M72 230 L74 256" stroke="#8EAD86" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.7"/>
+<path d="M84 230 L86 256" stroke="#8EAD86" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.7"/>
+<path d="M96 230 L98 256" stroke="#8EAD86" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.7"/>
+<path d="M108 230 L110 256" stroke="#8EAD86" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.7"/>
+<path d="M120 230 L122 256" stroke="#8EAD86" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.7"/>
+<path d="M132 230 L134 256" stroke="#8EAD86" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.7"/>
+<path d="M144 230 L146 256" stroke="#8EAD86" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.7"/>
+<path d="M156 230 L158 256" stroke="#8EAD86" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.7"/>
+<path d="M168 230 L170 256" stroke="#8EAD86" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.7"/>
+<path d="M180 230 L182 256" stroke="#8EAD86" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.7"/>
+<path d="M192 230 L194 256" stroke="#8EAD86" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.7"/>
+<path d="M159.5 191.5 L91.5 259.5" stroke="#D9534F" stroke-width="2.4" fill="none"/>
+<path d="M158.1 190.1 L90.1 258.1" stroke="#F2C14E" stroke-width="2.4" fill="none"/>
+<path d="M156.7 188.7 L88.7 256.7" stroke="#5FA36B" stroke-width="2.4" fill="none"/>
+<path d="M155.3 187.3 L87.3 255.3" stroke="#4A78B5" stroke-width="2.4" fill="none"/>
+<path d="M153.9 185.9 L85.9 253.9" stroke="#E88BA6" stroke-width="2.4" fill="none"/>
+<path d="M152.5 184.5 L84.5 252.5" stroke="#FFFFFF" stroke-width="2.4" fill="none"/>
+<path d="M160.2 192.2 L92.2 260.2" stroke="#7A5A48" stroke-width="1.4" fill="none"/>
+<path d="M151.8 183.8 L83.8 251.8" stroke="#7A5A48" stroke-width="1.4" fill="none"/>
+<circle cx="156" cy="191" r="4" fill="#C9A24A" />
+<ellipse cx="128" cy="122" rx="50" ry="56" fill="#F6D5BE" />
+<path d="M76 110 C78 74 102 56 128 56 C154 56 178 74 180 110 Q154 98 128 100 Q102 98 76 110 Z" fill="#2B2233"/>
+<path d="M96 113 Q107 106 118 105" fill="none" stroke="#2B2233" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M160 113 Q149 106 138 105" fill="none" stroke="#2B2233" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M100 127 Q108 133 116 127" fill="none" stroke="#2B2233" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M101 132 Q108 135 115 132" fill="none" stroke="#2B2233" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M140 127 Q148 133 156 127" fill="none" stroke="#2B2233" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M141 132 Q148 135 155 132" fill="none" stroke="#2B2233" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="108" cy="129" r="15" fill="none" stroke="#7A5A48" stroke-width="3"/>
+<circle cx="148" cy="129" r="15" fill="none" stroke="#7A5A48" stroke-width="3"/>
+<path d="M123 127 Q128 124 133 127" fill="none" stroke="#7A5A48" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M117 156 Q120 152 123 156 T129 156 T135 156 T139 155" fill="none" stroke="#B5566A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="97" cy="149" rx="11" ry="6" fill="#F29E98" opacity="0.95"/>
+<ellipse cx="159" cy="149" rx="11" ry="6" fill="#F29E98" opacity="0.95"/>
+<path d="M90 146 L87 152" stroke="#E0726C" stroke-width="1.6" stroke-linecap="round" fill="none" />
+<path d="M96 146 L93 152" stroke="#E0726C" stroke-width="1.6" stroke-linecap="round" fill="none" />
+<path d="M102 146 L99 152" stroke="#E0726C" stroke-width="1.6" stroke-linecap="round" fill="none" />
+<path d="M152 146 L149 152" stroke="#E0726C" stroke-width="1.6" stroke-linecap="round" fill="none" />
+<path d="M158 146 L155 152" stroke="#E0726C" stroke-width="1.6" stroke-linecap="round" fill="none" />
+<path d="M164 146 L161 152" stroke="#E0726C" stroke-width="1.6" stroke-linecap="round" fill="none" />
+<path d="M182 92 Q190 106 182 110 Q174 106 182 92 Z" fill="#8EC5E8"/>
+<path d="M180 102 Q181 106 183 107" fill="none" stroke="#FFFFFF" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

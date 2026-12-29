@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 640" width="400" height="640">
+<!-- Mumu (Amamiya Amu), weekend, three-quarter, stand, neutral. Twin Star Codes character kit. -->
+<defs><clipPath id="tomiface" clipPathUnits="userSpaceOnUse"><ellipse cx="128" cy="124" rx="54" ry="56"/></clipPath>
+<clipPath id="tomiface34" clipPathUnits="userSpaceOnUse"><ellipse cx="130.4" cy="124" rx="51.6" ry="56"/></clipPath>
+<pattern id="tweed" width="8" height="8" patternUnits="userSpaceOnUse">
+<rect x="1" y="1" width="2" height="1" fill="#FFFFFF" opacity="0.7"/>
+<rect x="5" y="4" width="1" height="2" fill="#C9677F"/>
+<rect x="2" y="6" width="2" height="1" fill="#F6D2DB"/>
+<rect x="6" y="0" width="1" height="1" fill="#8E4A5E" opacity="0.6"/>
+</pattern>
+<pattern id="knit" width="10" height="10" patternUnits="userSpaceOnUse">
+<path d="M0 5 Q2.5 1 5 5 Q7.5 1 10 5" stroke="#8EAD86" stroke-width="1.2" fill="none" opacity="0.8"/>
+</pattern></defs>
+<path d="M244 242 L256 318 L252 388" stroke="#C9677F" stroke-width="28" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M244 242 L256 318 L252 388" stroke="#E7A3B5" stroke-width="24" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M244 242 L256 318 L252 388" stroke="url(#tweed)" stroke-width="24" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M243.6 377.5 L261.6 378.5" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" fill="none" />
+<circle cx="252" cy="388" r="11" fill="#F8DCC6" />
+<g transform="translate(200 0) scale(0.94 1) translate(-196 0)"><path d="M178 500 L178 586" stroke="#F2D3BD" stroke-width="19" stroke-linecap="round" fill="none" />
+<path d="M222 500 L222 586" stroke="#F2D3BD" stroke-width="19" stroke-linecap="round" fill="none" />
+<path d="M146 390 Q200 402 254 390 L274 520 Q200 534 126 520 Z" fill="#F3ECE3"/>
+<path d="M149 410 L130 524" stroke="#E0D5C6" stroke-width="2" stroke-linecap="round" fill="none" />
+<path d="M171.4 410 L160.8 524" stroke="#E0D5C6" stroke-width="2" stroke-linecap="round" fill="none" />
+<path d="M200 410 L200 524" stroke="#E0D5C6" stroke-width="2" stroke-linecap="round" fill="none" />
+<path d="M228.6 410 L239.2 524" stroke="#E0D5C6" stroke-width="2" stroke-linecap="round" fill="none" />
+<path d="M251 410 L270 524" stroke="#E0D5C6" stroke-width="2" stroke-linecap="round" fill="none" />
+<ellipse cx="176" cy="594" rx="19" ry="9" fill="#C9677F" />
+<ellipse cx="224" cy="594" rx="19" ry="9" fill="#C9677F" />
+<path d="M166 588 L186 588" stroke="#C9677F" stroke-width="3" stroke-linecap="round" fill="none" />
+<path d="M214 588 L234 588" stroke="#C9677F" stroke-width="3" stroke-linecap="round" fill="none" /></g>
+<g transform="translate(212 0) scale(0.86 1) translate(-200 0)"><path d="M150 240 C150 226 168 218 200 218 C232 218 250 226 250 240 L256 394 Q200 406 144 394 Z" fill="#E7A3B5"/>
+<path d="M150 240 C150 226 168 218 200 218 C232 218 250 226 250 240 L256 394 Q200 406 144 394 Z" fill="url(#tweed)"/>
+<path d="M180 220 Q200 244 220 220 L222 398 L178 398 Z" fill="#FBF7F4"/>
+<path d="M178 222 Q200 248 222 222" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 2"/>
+<path d="M178 226 L176 398" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 2"/>
+<path d="M222 226 L224 398" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 2"/>
+<path d="M146 390 Q200 402 254 390" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 2"/>
+<circle cx="166" cy="292" r="4.5" fill="#F6EFE6" stroke="#C9A24A" stroke-width="1.4"/>
+<circle cx="166" cy="344" r="4.5" fill="#F6EFE6" stroke="#C9A24A" stroke-width="1.4"/>
+<circle cx="234" cy="292" r="4.5" fill="#F6EFE6" stroke="#C9A24A" stroke-width="1.4"/>
+<circle cx="234" cy="344" r="4.5" fill="#F6EFE6" stroke="#C9A24A" stroke-width="1.4"/>
+<path d="M154 360 L172 360" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 2"/>
+<path d="M228 360 L246 360" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 2"/></g>
+<g transform="translate(72 28)"><circle cx="120.8" cy="48" r="24" fill="#1E1A24" />
+<path d="M104.8 40 C112.8 30 128.8 30 136.8 40" fill="none" stroke="#3A3342" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M140.8 34 L168.8 20" stroke="#B8B8C0" stroke-width="3" stroke-linecap="round" fill="none" />
+<circle cx="170.8" cy="19" r="5" fill="#C94F5E" />
+<circle cx="163.8" cy="27" r="2.5" fill="#FFFFFF" />
+<rect x="115" y="160" width="26" height="34" rx="8" fill="#F2D3BD"/>
+<ellipse cx="129.2" cy="122" rx="48.2" ry="56" fill="#F8DCC6" />
+<path d="M85.2 112 C85.2 76 107.2 60 135.2 60 C163.2 60 185.2 76 185.2 112 C175.2 96 159.2 86 143.2 84 Q137.2 96 119.2 98 Q101.2 100 85.2 112 Z" fill="#1E1A24"/>
+<path d="M85.2 112 C83.2 128 85.2 146 91.2 158 C91.2 140 89.2 126 91.2 114 Z" fill="#1E1A24"/>
+<path d="M185.2 112 C187.2 128 185.2 146 179.2 158 C179.2 140 181.2 126 179.2 114 Z" fill="#1E1A24"/>
+<circle cx="81.2" cy="140" r="2.5" fill="#B8B8C0" />
+<g transform="translate(143.6 0) scale(0.9 1) translate(-128 0)"><path d="M96 114 Q107 109 118 113" fill="none" stroke="#1E1A24" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M160 114 Q149 109 138 113" fill="none" stroke="#1E1A24" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M98 130 Q108 120 118 130" fill="none" stroke="#1E1A24" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M117 128 L121 125" stroke="#1E1A24" stroke-width="2" stroke-linecap="round" fill="none" />
+<path d="M138 130 Q148 120 158 130" fill="none" stroke="#1E1A24" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M157 128 L161 125" stroke="#1E1A24" stroke-width="2" stroke-linecap="round" fill="none" />
+<ellipse cx="98" cy="148" rx="8" ry="4" fill="#F29E98" opacity="0.6"/>
+<ellipse cx="158" cy="148" rx="8" ry="4" fill="#F29E98" opacity="0.6"/>
+<path d="M126 140 Q128 143 130 140" fill="none" stroke="#D9A88C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M118 152 Q128 162 138 152 Q128 156 118 152 Z" fill="#B5566A"/>
+</g>
+<path d="M164 138 Q168 142 164 145" fill="none" stroke="#D9A88C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+<path d="M168 240 L152 318 L150 390" stroke="#C9677F" stroke-width="28" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M168 240 L152 318 L150 390" stroke="#E7A3B5" stroke-width="24" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M168 240 L152 318 L150 390" stroke="url(#tweed)" stroke-width="24" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M141.3 379.8 L159.3 380.3" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" fill="none" />
+<circle cx="150" cy="390" r="11" fill="#F8DCC6" />
+</svg>
