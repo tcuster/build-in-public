@@ -1,6 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 1160" width="1800" height="1160" xmlns:c2pa="http://c2pa.org/manifest">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 1160" width="1800" height="1160">
 <!-- Mumu model sheet -->
-<defs><pattern id="tweed" width="8" height="8" patternUnits="userSpaceOnUse">
+<defs><clipPath id="tomiface" clipPathUnits="userSpaceOnUse"><ellipse cx="128" cy="124" rx="54" ry="56"/></clipPath>
+<clipPath id="tomiface34" clipPathUnits="userSpaceOnUse"><ellipse cx="130.4" cy="124" rx="51.6" ry="56"/></clipPath>
+<pattern id="tweed" width="8" height="8" patternUnits="userSpaceOnUse">
 <rect x="1" y="1" width="2" height="1" fill="#FFFFFF" opacity="0.7"/>
 <rect x="5" y="4" width="1" height="2" fill="#C9677F"/>
 <rect x="2" y="6" width="2" height="1" fill="#F6D2DB"/>
@@ -344,7 +346,9 @@
 <path d="M241.6 379.5 L259.5 380.5" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" fill="none" />
 <circle cx="250" cy="390" r="11" fill="#F8DCC6" /></svg>
 <text x="48" y="660" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="700" fill="#2B2233">EXPRESSIONS</text>
-<svg x="40" y="680" width="130" height="130" viewBox="0 0 256 256"><defs><pattern id="tweed" width="8" height="8" patternUnits="userSpaceOnUse">
+<svg x="40" y="680" width="130" height="130" viewBox="0 0 256 256"><defs><clipPath id="tomiface" clipPathUnits="userSpaceOnUse"><ellipse cx="128" cy="124" rx="54" ry="56"/></clipPath>
+<clipPath id="tomiface34" clipPathUnits="userSpaceOnUse"><ellipse cx="130.4" cy="124" rx="51.6" ry="56"/></clipPath>
+<pattern id="tweed" width="8" height="8" patternUnits="userSpaceOnUse">
 <rect x="1" y="1" width="2" height="1" fill="#FFFFFF" opacity="0.7"/>
 <rect x="5" y="4" width="1" height="2" fill="#C9677F"/>
 <rect x="2" y="6" width="2" height="1" fill="#F6D2DB"/>
@@ -389,7 +393,9 @@
 <path d="M118 152 Q128 162 138 152 Q128 156 118 152 Z" fill="#B5566A"/>
 </svg>
 <text x="105" y="834" text-anchor="middle" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#6B6475">neutral</text>
-<svg x="180" y="680" width="130" height="130" viewBox="0 0 256 256"><defs><pattern id="tweed" width="8" height="8" patternUnits="userSpaceOnUse">
+<svg x="180" y="680" width="130" height="130" viewBox="0 0 256 256"><defs><clipPath id="tomiface" clipPathUnits="userSpaceOnUse"><ellipse cx="128" cy="124" rx="54" ry="56"/></clipPath>
+<clipPath id="tomiface34" clipPathUnits="userSpaceOnUse"><ellipse cx="130.4" cy="124" rx="51.6" ry="56"/></clipPath>
+<pattern id="tweed" width="8" height="8" patternUnits="userSpaceOnUse">
 <rect x="1" y="1" width="2" height="1" fill="#FFFFFF" opacity="0.7"/>
 <rect x="5" y="4" width="1" height="2" fill="#C9677F"/>
 <rect x="2" y="6" width="2" height="1" fill="#F6D2DB"/>
@@ -433,7 +439,9 @@
 <ellipse cx="97" cy="149" rx="9" ry="4.5" fill="#F29E98" opacity="0.75"/>
 <ellipse cx="159" cy="149" rx="9" ry="4.5" fill="#F29E98" opacity="0.75"/></svg>
 <text x="245" y="834" text-anchor="middle" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#6B6475">happy</text>
-<svg x="320" y="680" width="130" height="130" viewBox="0 0 256 256"><defs><pattern id="tweed" width="8" height="8" patternUnits="userSpaceOnUse">
+<svg x="320" y="680" width="130" height="130" viewBox="0 0 256 256"><defs><clipPath id="tomiface" clipPathUnits="userSpaceOnUse"><ellipse cx="128" cy="124" rx="54" ry="56"/></clipPath>
+<clipPath id="tomiface34" clipPathUnits="userSpaceOnUse"><ellipse cx="130.4" cy="124" rx="51.6" ry="56"/></clipPath>
+<pattern id="tweed" width="8" height="8" patternUnits="userSpaceOnUse">
 <rect x="1" y="1" width="2" height="1" fill="#FFFFFF" opacity="0.7"/>
 <rect x="5" y="4" width="1" height="2" fill="#C9677F"/>
 <rect x="2" y="6" width="2" height="1" fill="#F6D2DB"/>
@@ -477,7 +485,9 @@
 <path d="M84 132 Q78 142 84 146 Q90 142 84 132 Z" fill="#8EC5E8"/>
 <path d="M172 132 Q166 142 172 146 Q178 142 172 132 Z" fill="#8EC5E8"/></svg>
 <text x="385" y="834" text-anchor="middle" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#6B6475">laughing</text>
-<svg x="460" y="680" width="130" height="130" viewBox="0 0 256 256"><defs><pattern id="tweed" width="8" height="8" patternUnits="userSpaceOnUse">
+<svg x="460" y="680" width="130" height="130" viewBox="0 0 256 256"><defs><clipPath id="tomiface" clipPathUnits="userSpaceOnUse"><ellipse cx="128" cy="124" rx="54" ry="56"/></clipPath>
+<clipPath id="tomiface34" clipPathUnits="userSpaceOnUse"><ellipse cx="130.4" cy="124" rx="51.6" ry="56"/></clipPath>
+<pattern id="tweed" width="8" height="8" patternUnits="userSpaceOnUse">
 <rect x="1" y="1" width="2" height="1" fill="#FFFFFF" opacity="0.7"/>
 <rect x="5" y="4" width="1" height="2" fill="#C9677F"/>
 <rect x="2" y="6" width="2" height="1" fill="#F6D2DB"/>
@@ -526,7 +536,9 @@
 <circle cx="186" cy="88" r="4" fill="#A9A3B6" />
 <circle cx="198" cy="72" r="5.5" fill="#A9A3B6" /></svg>
 <text x="525" y="834" text-anchor="middle" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#6B6475">thinking</text>
-<svg x="600" y="680" width="130" height="130" viewBox="0 0 256 256"><defs><pattern id="tweed" width="8" height="8" patternUnits="userSpaceOnUse">
+<svg x="600" y="680" width="130" height="130" viewBox="0 0 256 256"><defs><clipPath id="tomiface" clipPathUnits="userSpaceOnUse"><ellipse cx="128" cy="124" rx="54" ry="56"/></clipPath>
+<clipPath id="tomiface34" clipPathUnits="userSpaceOnUse"><ellipse cx="130.4" cy="124" rx="51.6" ry="56"/></clipPath>
+<pattern id="tweed" width="8" height="8" patternUnits="userSpaceOnUse">
 <rect x="1" y="1" width="2" height="1" fill="#FFFFFF" opacity="0.7"/>
 <rect x="5" y="4" width="1" height="2" fill="#C9677F"/>
 <rect x="2" y="6" width="2" height="1" fill="#F6D2DB"/>
@@ -578,7 +590,9 @@
 <path d="M66 74 L74 86" stroke="#1E1A24" stroke-width="3" stroke-linecap="round" fill="none" />
 <path d="M58 92 L70 96" stroke="#1E1A24" stroke-width="3" stroke-linecap="round" fill="none" /></svg>
 <text x="665" y="834" text-anchor="middle" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#6B6475">surprised</text>
-<svg x="740" y="680" width="130" height="130" viewBox="0 0 256 256"><defs><pattern id="tweed" width="8" height="8" patternUnits="userSpaceOnUse">
+<svg x="740" y="680" width="130" height="130" viewBox="0 0 256 256"><defs><clipPath id="tomiface" clipPathUnits="userSpaceOnUse"><ellipse cx="128" cy="124" rx="54" ry="56"/></clipPath>
+<clipPath id="tomiface34" clipPathUnits="userSpaceOnUse"><ellipse cx="130.4" cy="124" rx="51.6" ry="56"/></clipPath>
+<pattern id="tweed" width="8" height="8" patternUnits="userSpaceOnUse">
 <rect x="1" y="1" width="2" height="1" fill="#FFFFFF" opacity="0.7"/>
 <rect x="5" y="4" width="1" height="2" fill="#C9677F"/>
 <rect x="2" y="6" width="2" height="1" fill="#F6D2DB"/>
@@ -625,7 +639,9 @@
 <path d="M117 156 Q120 152 123 156 T129 156 T135 156 T139 155" fill="none" stroke="#B5566A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M150 172 Q164 168 168 176 Q176 172 180 180 Q172 188 160 182 Q150 184 150 172 Z" fill="#FFFFFF" opacity="0.9" stroke="#C9C3D3" stroke-width="1.5"/></svg>
 <text x="805" y="834" text-anchor="middle" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#6B6475">tired</text>
-<svg x="880" y="680" width="130" height="130" viewBox="0 0 256 256"><defs><pattern id="tweed" width="8" height="8" patternUnits="userSpaceOnUse">
+<svg x="880" y="680" width="130" height="130" viewBox="0 0 256 256"><defs><clipPath id="tomiface" clipPathUnits="userSpaceOnUse"><ellipse cx="128" cy="124" rx="54" ry="56"/></clipPath>
+<clipPath id="tomiface34" clipPathUnits="userSpaceOnUse"><ellipse cx="130.4" cy="124" rx="51.6" ry="56"/></clipPath>
+<pattern id="tweed" width="8" height="8" patternUnits="userSpaceOnUse">
 <rect x="1" y="1" width="2" height="1" fill="#FFFFFF" opacity="0.7"/>
 <rect x="5" y="4" width="1" height="2" fill="#C9677F"/>
 <rect x="2" y="6" width="2" height="1" fill="#F6D2DB"/>
@@ -676,7 +692,9 @@
 <path d="M66 84 Q66 90 72 90 Q66 90 66 96 Q66 90 60 90 Q66 90 66 84 Z" fill="#F2C14E"/>
 <path d="M200 99 Q200 104 205 104 Q200 104 200 109 Q200 104 195 104 Q200 104 200 99 Z" fill="#F2C14E"/></svg>
 <text x="945" y="834" text-anchor="middle" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#6B6475">determined</text>
-<svg x="1020" y="680" width="130" height="130" viewBox="0 0 256 256"><defs><pattern id="tweed" width="8" height="8" patternUnits="userSpaceOnUse">
+<svg x="1020" y="680" width="130" height="130" viewBox="0 0 256 256"><defs><clipPath id="tomiface" clipPathUnits="userSpaceOnUse"><ellipse cx="128" cy="124" rx="54" ry="56"/></clipPath>
+<clipPath id="tomiface34" clipPathUnits="userSpaceOnUse"><ellipse cx="130.4" cy="124" rx="51.6" ry="56"/></clipPath>
+<pattern id="tweed" width="8" height="8" patternUnits="userSpaceOnUse">
 <rect x="1" y="1" width="2" height="1" fill="#FFFFFF" opacity="0.7"/>
 <rect x="5" y="4" width="1" height="2" fill="#C9677F"/>
 <rect x="2" y="6" width="2" height="1" fill="#F6D2DB"/>
@@ -728,7 +746,9 @@
 <path d="M182 92 Q190 106 182 110 Q174 106 182 92 Z" fill="#8EC5E8"/>
 <path d="M180 102 Q181 106 183 107" fill="none" stroke="#FFFFFF" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
 <text x="1085" y="834" text-anchor="middle" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#6B6475">embarrassed</text>
-<svg x="40" y="880" width="130" height="130" viewBox="0 0 256 256"><defs><pattern id="tweed" width="8" height="8" patternUnits="userSpaceOnUse">
+<svg x="40" y="880" width="130" height="130" viewBox="0 0 256 256"><defs><clipPath id="tomiface" clipPathUnits="userSpaceOnUse"><ellipse cx="128" cy="124" rx="54" ry="56"/></clipPath>
+<clipPath id="tomiface34" clipPathUnits="userSpaceOnUse"><ellipse cx="130.4" cy="124" rx="51.6" ry="56"/></clipPath>
+<pattern id="tweed" width="8" height="8" patternUnits="userSpaceOnUse">
 <rect x="1" y="1" width="2" height="1" fill="#FFFFFF" opacity="0.7"/>
 <rect x="5" y="4" width="1" height="2" fill="#C9677F"/>
 <rect x="2" y="6" width="2" height="1" fill="#F6D2DB"/>
@@ -776,7 +796,9 @@
 <path d="M182 92 Q190 106 182 110 Q174 106 182 92 Z" fill="#8EC5E8"/>
 <path d="M180 102 Q181 106 183 107" fill="none" stroke="#FFFFFF" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
 <text x="105" y="1034" text-anchor="middle" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#6B6475">worried</text>
-<svg x="180" y="880" width="130" height="130" viewBox="0 0 256 256"><defs><pattern id="tweed" width="8" height="8" patternUnits="userSpaceOnUse">
+<svg x="180" y="880" width="130" height="130" viewBox="0 0 256 256"><defs><clipPath id="tomiface" clipPathUnits="userSpaceOnUse"><ellipse cx="128" cy="124" rx="54" ry="56"/></clipPath>
+<clipPath id="tomiface34" clipPathUnits="userSpaceOnUse"><ellipse cx="130.4" cy="124" rx="51.6" ry="56"/></clipPath>
+<pattern id="tweed" width="8" height="8" patternUnits="userSpaceOnUse">
 <rect x="1" y="1" width="2" height="1" fill="#FFFFFF" opacity="0.7"/>
 <rect x="5" y="4" width="1" height="2" fill="#C9677F"/>
 <rect x="2" y="6" width="2" height="1" fill="#F6D2DB"/>
@@ -823,7 +845,9 @@
 <path d="M117 156 Q120 152 123 156 T129 156 T135 156 T139 155" fill="none" stroke="#B5566A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="186" y="88" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="34" font-weight="800" fill="#1E1A24">?</text></svg>
 <text x="245" y="1034" text-anchor="middle" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#6B6475">confused</text>
-<svg x="320" y="880" width="130" height="130" viewBox="0 0 256 256"><defs><pattern id="tweed" width="8" height="8" patternUnits="userSpaceOnUse">
+<svg x="320" y="880" width="130" height="130" viewBox="0 0 256 256"><defs><clipPath id="tomiface" clipPathUnits="userSpaceOnUse"><ellipse cx="128" cy="124" rx="54" ry="56"/></clipPath>
+<clipPath id="tomiface34" clipPathUnits="userSpaceOnUse"><ellipse cx="130.4" cy="124" rx="51.6" ry="56"/></clipPath>
+<pattern id="tweed" width="8" height="8" patternUnits="userSpaceOnUse">
 <rect x="1" y="1" width="2" height="1" fill="#FFFFFF" opacity="0.7"/>
 <rect x="5" y="4" width="1" height="2" fill="#C9677F"/>
 <rect x="2" y="6" width="2" height="1" fill="#F6D2DB"/>
@@ -870,7 +894,9 @@
 <path d="M120 159 Q128 151 136 159" fill="none" stroke="#B5566A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M154 140 Q148 152 154 156 Q160 152 154 140 Z" fill="#8EC5E8"/></svg>
 <text x="385" y="1034" text-anchor="middle" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#6B6475">sad</text>
-<svg x="460" y="880" width="130" height="130" viewBox="0 0 256 256"><defs><pattern id="tweed" width="8" height="8" patternUnits="userSpaceOnUse">
+<svg x="460" y="880" width="130" height="130" viewBox="0 0 256 256"><defs><clipPath id="tomiface" clipPathUnits="userSpaceOnUse"><ellipse cx="128" cy="124" rx="54" ry="56"/></clipPath>
+<clipPath id="tomiface34" clipPathUnits="userSpaceOnUse"><ellipse cx="130.4" cy="124" rx="51.6" ry="56"/></clipPath>
+<pattern id="tweed" width="8" height="8" patternUnits="userSpaceOnUse">
 <rect x="1" y="1" width="2" height="1" fill="#FFFFFF" opacity="0.7"/>
 <rect x="5" y="4" width="1" height="2" fill="#C9677F"/>
 <rect x="2" y="6" width="2" height="1" fill="#F6D2DB"/>
@@ -917,7 +943,9 @@
 <path d="M66 84 Q66 90 72 90 Q66 90 66 96 Q66 90 60 90 Q66 90 66 84 Z" fill="#F2C14E"/>
 <path d="M200 99 Q200 104 205 104 Q200 104 200 109 Q200 104 195 104 Q200 104 200 99 Z" fill="#F2C14E"/></svg>
 <text x="525" y="1034" text-anchor="middle" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#6B6475">proud</text>
-<svg x="600" y="880" width="130" height="130" viewBox="0 0 256 256"><defs><pattern id="tweed" width="8" height="8" patternUnits="userSpaceOnUse">
+<svg x="600" y="880" width="130" height="130" viewBox="0 0 256 256"><defs><clipPath id="tomiface" clipPathUnits="userSpaceOnUse"><ellipse cx="128" cy="124" rx="54" ry="56"/></clipPath>
+<clipPath id="tomiface34" clipPathUnits="userSpaceOnUse"><ellipse cx="130.4" cy="124" rx="51.6" ry="56"/></clipPath>
+<pattern id="tweed" width="8" height="8" patternUnits="userSpaceOnUse">
 <rect x="1" y="1" width="2" height="1" fill="#FFFFFF" opacity="0.7"/>
 <rect x="5" y="4" width="1" height="2" fill="#C9677F"/>
 <rect x="2" y="6" width="2" height="1" fill="#F6D2DB"/>
@@ -968,7 +996,9 @@
 <path d="M66 84 Q66 90 72 90 Q66 90 66 96 Q66 90 60 90 Q66 90 66 84 Z" fill="#F2C14E"/>
 <path d="M200 99 Q200 104 205 104 Q200 104 200 109 Q200 104 195 104 Q200 104 200 99 Z" fill="#F2C14E"/></svg>
 <text x="665" y="1034" text-anchor="middle" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#6B6475">excited</text>
-<svg x="740" y="880" width="130" height="130" viewBox="0 0 256 256"><defs><pattern id="tweed" width="8" height="8" patternUnits="userSpaceOnUse">
+<svg x="740" y="880" width="130" height="130" viewBox="0 0 256 256"><defs><clipPath id="tomiface" clipPathUnits="userSpaceOnUse"><ellipse cx="128" cy="124" rx="54" ry="56"/></clipPath>
+<clipPath id="tomiface34" clipPathUnits="userSpaceOnUse"><ellipse cx="130.4" cy="124" rx="51.6" ry="56"/></clipPath>
+<pattern id="tweed" width="8" height="8" patternUnits="userSpaceOnUse">
 <rect x="1" y="1" width="2" height="1" fill="#FFFFFF" opacity="0.7"/>
 <rect x="5" y="4" width="1" height="2" fill="#C9677F"/>
 <rect x="2" y="6" width="2" height="1" fill="#F6D2DB"/>
@@ -1015,7 +1045,9 @@
 <text x="194" y="74" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="800" fill="#7A86B8">z</text>
 <text x="210" y="52" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="800" fill="#7A86B8">z</text></svg>
 <text x="805" y="1034" text-anchor="middle" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#6B6475">sleepy</text>
-<svg x="880" y="880" width="130" height="130" viewBox="0 0 256 256"><defs><pattern id="tweed" width="8" height="8" patternUnits="userSpaceOnUse">
+<svg x="880" y="880" width="130" height="130" viewBox="0 0 256 256"><defs><clipPath id="tomiface" clipPathUnits="userSpaceOnUse"><ellipse cx="128" cy="124" rx="54" ry="56"/></clipPath>
+<clipPath id="tomiface34" clipPathUnits="userSpaceOnUse"><ellipse cx="130.4" cy="124" rx="51.6" ry="56"/></clipPath>
+<pattern id="tweed" width="8" height="8" patternUnits="userSpaceOnUse">
 <rect x="1" y="1" width="2" height="1" fill="#FFFFFF" opacity="0.7"/>
 <rect x="5" y="4" width="1" height="2" fill="#C9677F"/>
 <rect x="2" y="6" width="2" height="1" fill="#F6D2DB"/>
@@ -1072,7 +1104,9 @@
 <path d="M211.7 67.1 L217.6 68.2" stroke="#F2C14E" stroke-width="2.4" stroke-linecap="round" fill="none" />
 <path d="M205.6 77.8 L209.4 82.4" stroke="#F2C14E" stroke-width="2.4" stroke-linecap="round" fill="none" /></svg>
 <text x="945" y="1034" text-anchor="middle" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#6B6475">idea</text>
-<svg x="1020" y="880" width="130" height="130" viewBox="0 0 256 256"><defs><pattern id="tweed" width="8" height="8" patternUnits="userSpaceOnUse">
+<svg x="1020" y="880" width="130" height="130" viewBox="0 0 256 256"><defs><clipPath id="tomiface" clipPathUnits="userSpaceOnUse"><ellipse cx="128" cy="124" rx="54" ry="56"/></clipPath>
+<clipPath id="tomiface34" clipPathUnits="userSpaceOnUse"><ellipse cx="130.4" cy="124" rx="51.6" ry="56"/></clipPath>
+<pattern id="tweed" width="8" height="8" patternUnits="userSpaceOnUse">
 <rect x="1" y="1" width="2" height="1" fill="#FFFFFF" opacity="0.7"/>
 <rect x="5" y="4" width="1" height="2" fill="#C9677F"/>
 <rect x="2" y="6" width="2" height="1" fill="#F6D2DB"/>
@@ -1148,4 +1182,4 @@
 <text x="1200" y="1036" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#2B2233">•  Work: black, white and grey, sharp lines</text>
 <text x="1200" y="1066" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#2B2233">•  Weekend: pink tweed with dotted white trim</text>
 <text x="1200" y="1096" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#2B2233">•  Never romantic, always friendly</text>
-<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo0MzUyNzRkNy1jNGY5LTQ1MDYtYjRjZC0zMDg1YTZkNTcwNTQAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaNcJYa0bMcRkVj1E/CY8Fj4AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDoyZGM4ODg1MC1lNDliLTRlYmEtYWMxOC05MzdmZDljMjMxZWRscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoYHBdcNQ+PSDi6xCfyRfzrgAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggan+ecTD1qN6pi7IA01FFHUNLG73Mj3kS42wZgUYYX4KkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaDSJruhVWXigRAvRsFwznlQAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRKAAAAAAAAAAAAAGRoYXNoWCBz9o9zJDVkfJF2ye7254Wi8eFiXbb90Kjagzrb1k2fPGRuYW1lbmp1bWJmIG1hbmlmZXN0amV4Y2x1c2lvbnOBomVzdGFydBoAAZEMZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjQzNTI3NGQ3LWM0ZjktNDUwNi1iNGNkLTMwODVhNmQ1NzA1NC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmViMTNmZGFlLWY4MmItNDcxOC05NTA2LWRjZTIwMzFiYzJmYXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBqf55xMPWo3qmLsgDTUUUdQ0sbvcyPeRLjbBmBRhhfgqJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg86aQa4dbY3EYiuAmQI2r9OjYS4DnQ8ek9U47BifoLGCiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg2REfnjUsit8/fC27pjX/3GucyDdLDlXUVXP0qjpoaRx0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQL2gT3D4qJAubbnFoM2zMqqXVkoCnodx4281tchGXVe3X8HEfvWOaVIW+VLGs7OHWWtlJeLEH1D/eAg9QZcCn7g=</c2pa:manifest></metadata></svg>
+</svg>

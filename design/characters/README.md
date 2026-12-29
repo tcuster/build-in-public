@@ -1,4 +1,4 @@
-# Character kits: Mori Mori and Mumu
+# Character kits: Mori Mori, Mumu and Tomi
 
 Source for the cartoon art in `public/characters/`. Drawn in the same flat style as the team avatars.
 
@@ -21,7 +21,7 @@ What's in `public/characters/`:
 
 | Path | Format |
 |---|---|
-| `samples/` | 10 finished scenes, 1200 x 675 JPG, good as post hero images |
+| `samples/` | 18 finished scenes, 1200 x 675 JPG, good as post hero images |
 | `scenes/` | 14 empty backgrounds, 1200 x 675 JPG |
 | `model-sheets/` | One reference page per character |
 | `<character>/poses/<outfit>/` | Full-body poses, transparent SVG |

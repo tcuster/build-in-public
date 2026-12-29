@@ -86,7 +86,44 @@ MUMU = {
     },
 }
 
-CHARS = {"mori-mori": MORI, "mumu": MUMU}
+TOMI = {
+    "id": "tomi",
+    "name": "Tomi",
+    "work_name": "Thomas",
+    "hair": "#2E2724",
+    "hair_hi": "#4A403A",
+    "gray": "#9C958E",
+    "face": "#F3CDB2",
+    "skin": "#E8B898",
+    "ink": "#2E2724",
+    "blush": "#F0A090",
+    "mouth": "#B5566A",
+    "tongue": "#E88A8A",
+    "glasses": None,
+    "eyes_default": "dot",
+    "lash": False,
+    "outfits": {
+        "work": {
+            "label": "Work: black blazer, white open-collar shirt, black trousers",
+            "bg": "#E6E9EC", "bg2": "#D5DAE0",
+            "jacket": "#1F1D22", "jacket_line": "#47444E", "lapel": "#2B2930",
+            "inner": "#FFFFFF", "bottom": "#1F1D22", "bottom_line": "#141216",
+            "shoe": "#1A1716", "shoe_hi": "#3A3432", "legs": None,
+            "style": "suit", "pants": "slim", "strap": False,
+        },
+        "weekend": {
+            "label": "Weekend: deep teal coat, cream sweater, khakis",
+            "bg": "#E0EEEC", "bg2": "#C8E0DC",
+            "jacket": "#1F5C5E", "jacket_line": "#164446", "lapel": "#27696B",
+            "inner": "#F0E8D8", "bottom": "#C9B48A", "bottom_line": "#B09A6E",
+            "shoe": "#6B4A35", "shoe_hi": "#8A6650", "legs": None,
+            "style": "coat", "pants": "slim", "strap": False,
+        },
+    },
+}
+
+CHARS = {"mori-mori": MORI, "mumu": MUMU, "tomi": TOMI}
+BUILD = {"tomi": 1.12}  # horizontal body scale (broader build)
 
 FONT = "Inter, 'Helvetica Neue', Arial, sans-serif"
 
@@ -143,7 +180,7 @@ def strap_band(p1, p2, width=12, colors=SAEKDONG, outline="#7A5A48"):
 # ----------------------------------------------------------------------------
 
 def eye_y(c):
-    return 130 if c["id"] == "mori-mori" else 127
+    return {"mori-mori": 130, "tomi": 126}.get(c["id"], 127)
 
 
 def eye(c, kind, cx, cy, side, look=(0, 0)):
@@ -217,7 +254,8 @@ def eye(c, kind, cx, cy, side, look=(0, 0)):
     return "\n".join(o)
 
 
-BROW_BASE = {"mori-mori": ((96, 112), (107, 107), (118, 111)),
+BROW_BASE = {"tomi": ((94, 111), (106, 106), (119, 109)),
+             "mori-mori": ((96, 112), (107, 107), (118, 111)),
              "mumu": ((96, 114), (107, 109), (118, 113))}
 
 
@@ -236,7 +274,7 @@ def brow(c, kind, side):
         y1, yc, y2 = y1 + 3, yc + 2, y2 - 1
     if side == "R":
         x1, xc, x2 = 256 - x1, 256 - xc, 256 - x2
-    return path(f"M{x1} {y1} Q{xc} {yc} {x2} {y2}", stroke=c["ink"], sw=3)
+    return path(f"M{x1} {y1} Q{xc} {yc} {x2} {y2}", stroke=c["ink"], sw=4.6 if c["id"] == "tomi" else 3)
 
 
 def mouth(c, kind):
@@ -362,7 +400,13 @@ def face_features(c, expr):
               ellipse(159 if c["id"] == "mori-mori" else 158, 150 if c["id"] == "mori-mori" else 148, 8, 4, c["blush"], 'opacity="0.6"')]
     if c["id"] == "mumu":
         o.append(path("M126 140 Q128 143 130 140", stroke="#D9A88C", sw=2))
-    o.append(mouth(c, mth))
+    if c["id"] == "tomi":
+        o.insert(0, tomi_stubble())
+        o.append(path("M125 126 Q121 137 125 140 Q130 142 134 139", stroke="#D49A7C", sw=2.4))
+        o.append(f'<g transform="translate(0 6)">{mouth(c, mth)}</g>')
+        o.append(tomi_mustache())
+    else:
+        o.append(mouth(c, mth))
     o.append(extras(c, ex))
     return "\n".join(o)
 
@@ -399,6 +443,31 @@ def mumu_hair_front(dx=0):
     ])
 
 
+def tomi_stubble():
+    return '<g clip-path="url(#tomiface)">' + path("M76 128 C76 162 98 180 128 180 C158 180 180 162 180 128 C172 144 162 150 150 148 "
+                "Q128 142 106 148 C94 150 84 144 76 128 Z", fill="#6E6259", extra='opacity="0.2"') + "</g>"
+
+
+def tomi_mustache():
+    return path("M103 152 Q106 141 128 141 Q150 141 153 152 Q154 158 149 158 Q144 151 128 151 "
+                "Q112 151 107 158 Q102 158 103 152 Z", fill=TOMI["hair"])
+
+
+def tomi_hair(dx=0, back=False):
+    h, g = TOMI["hair"], TOMI["gray"]
+    o = [path(f"M{72+dx} 120 C{68+dx} 80 {92+dx} 58 {128+dx} 58 C{164+dx} 58 {188+dx} 80 {184+dx} 120 "
+              f"C{180+dx} 106 {176+dx} 98 {170+dx} 94 Q{152+dx} 84 {128+dx} 86 Q{104+dx} 85 {88+dx} 94 "
+              f"Q{80+dx} 102 {72+dx} 120 Z", fill=h)]
+    # short textured front: a few tufts along the hairline
+    for x in (102, 120, 140, 158):
+        o.append(path(f"M{x-8+dx} {88 if x in (120, 140) else 91} Q{x+2+dx} {96 if x in (120, 140) else 99} {x+8+dx} {86 if x in (120, 140) else 89} Z", fill=h))
+    # a little gray at the temples and top
+    for d in (f"M{80+dx} 112 L{84+dx} 100", f"M{86+dx} 108 L{90+dx} 97", f"M{176+dx} 112 L{172+dx} 100",
+              f"M{170+dx} 108 L{166+dx} 97", f"M{118+dx} 66 L{124+dx} 62", f"M{136+dx} 66 L{142+dx} 63"):
+        o.append(path(d, stroke=g, sw=1.8))
+    return "\n".join(o)
+
+
 def head_front(c, expr="neutral", turn=0.0):
     """Front head (turn=0) or three-quarter head (turn about 0.5), avatar space."""
     o = []
@@ -414,6 +483,13 @@ def head_front(c, expr="neutral", turn=0.0):
         o.append(mori_bangs(dx))
         if turn:
             o.append(path("M70 112 C70 140 74 160 82 172 C88 150 88 128 86 108 Z", fill=c["hair"]))
+    elif c["id"] == "tomi":
+        o.append(f'<rect x="113" y="160" width="30" height="34" rx="8" fill="{c["skin"]}"/>')
+        o.append(ellipse(74 + 6 * turn, 128, 7, 11, c["skin"]))
+        if turn < 0.4:
+            o.append(ellipse(182, 128, 7, 11, c["skin"]))
+        o.append(ellipse(128 + 4 * turn, 124, 54 - 4 * turn, 56, c["face"]))
+        o.append(tomi_hair(dx))
     else:
         o.append(mumu_bun(-12 * turn))
         o.append(f'<rect x="115" y="160" width="26" height="34" rx="8" fill="{c["skin"]}"/>')
@@ -423,6 +499,9 @@ def head_front(c, expr="neutral", turn=0.0):
         if turn < 0.4:
             o.append(circle(176, 140, 2.5, "#B8B8C0"))
     feats = face_features(c, expr)
+    if turn and c["id"] == "tomi":
+        feats = feats.replace(tomi_stubble(), "")
+        o.append(tomi_stubble().replace("tomiface)", "tomiface34)"))
     if turn:
         feats = (f'<g transform="translate({f(128+fx)} 0) scale({f(sx)} 1) translate(-128 0)">' + feats +
                  "</g>")
@@ -440,7 +519,9 @@ def head_profile(c, expr="neutral"):
     ink = c["ink"]
     name, eyes, brows, mth, ex, look = EXPR[expr]
     eyes = eyes or c["eyes_default"]
-    if c["id"] == "mori-mori":
+    if c["id"] == "tomi":
+        pass
+    elif c["id"] == "mori-mori":
         # back of the bob
         o.append(path("M76 120 C72 74 98 52 128 52 C160 52 178 74 178 104 L150 104 L132 118 L134 176 "
                       "C116 182 92 182 72 174 Z", fill=c["hair"]))
@@ -457,6 +538,16 @@ def head_profile(c, expr="neutral"):
     if c["id"] == "mori-mori":
         o.append(path("M72 118 C70 72 98 52 130 52 C160 52 178 72 180 106 Q162 96 148 100 Q136 98 126 102 "
                       "L120 116 Q118 142 122 176 C104 182 86 180 70 174 C66 150 70 132 72 118 Z", fill=c["hair"]))
+    elif c["id"] == "tomi":
+        o.append(path("M76 128 C78 160 96 178 124 180 C144 180 162 172 170 160 C160 158 150 156 140 158 "
+                      "Q120 150 108 140 Q90 136 76 128 Z", fill="#6E6259", extra='opacity="0.2"'))
+        o.append(path("M72 120 C70 80 94 60 126 60 C152 60 172 72 178 100 Q172 92 164 90 Q150 84 136 88 "
+                      "Q124 92 116 102 Q110 114 112 126 L100 132 Q86 136 76 140 Z", fill=c["hair"]))
+        for d in ("M100 104 L106 96", "M94 112 L100 104", "M86 90 L92 84"):
+            o.append(path(d, stroke=c["gray"], sw=1.8))
+        o.append(ellipse(110, 130, 8, 12, c["skin"]))
+        o.append(path("M152 148 Q164 144 174 148 Q174 156 168 156 Q162 151 152 154 Z", fill=c["hair"]))
+        o.append(path("M168 120 Q178 134 170 142", stroke="#D49A7C", sw=2))
     else:
         o.append(path("M76 116 C76 78 100 62 128 62 C152 62 172 76 176 104 C162 92 146 88 132 92 "
                       "Q116 96 102 112 Q92 124 90 142 C80 134 76 126 76 116 Z", fill=c["hair"]))
@@ -495,6 +586,8 @@ def head_profile(c, expr="neutral"):
     o.append(ellipse(146, 149, 7, 4, c["blush"], 'opacity="0.6"'))
     # mouth
     mm = c["mouth"]
+    if c["id"] == "tomi":
+        o.append('<g transform="translate(0 6)">')
     if mth in ("laugh", "grin", "big_smile"):
         o.append(path("M154 152 L166 151 Q164 158 159 158 Q155 157 154 152 Z", fill=mm))
     elif mth in ("open_o", "yawn", "small_o"):
@@ -505,13 +598,24 @@ def head_profile(c, expr="neutral"):
         o.append(line(152, 156, 164, 155, mm, 3))
     else:
         o.append(path("M152 153 Q158 158 165 151", stroke=mm, sw=3))
-    if c["id"] == "mumu":
-        pass
+    if c["id"] == "tomi":
+        o.append("</g>")
+        o.append(path("M152 148 Q164 144 174 148 Q174 156 168 156 Q162 151 152 154 Z", fill=c["hair"]))
     return "\n".join(o)
 
 
 def head_back(c):
     o = []
+    if c["id"] == "tomi":
+        o.append(f'<rect x="113" y="156" width="30" height="38" rx="8" fill="{c["skin"]}"/>')
+        o.append(ellipse(74, 128, 7, 11, c["skin"]))
+        o.append(ellipse(182, 128, 7, 11, c["skin"]))
+        o.append(ellipse(128, 124, 54, 56, c["face"]))
+        o.append(path("M74 124 C70 80 94 58 128 58 C162 58 186 80 182 124 C180 146 172 160 160 166 "
+                      "Q128 160 96 166 C84 160 76 146 74 124 Z", fill=c["hair"]))
+        for d in ("M84 118 L88 104", "M172 118 L168 104", "M120 70 L126 66", "M140 72 L146 68"):
+            o.append(path(d, stroke=c["gray"], sw=1.8))
+        return "\n".join(o)
     if c["id"] == "mori-mori":
         o.append(f'<rect x="115" y="158" width="26" height="36" rx="8" fill="{c["skin"]}"/>')
         o.append(path("M66 122 C66 70 96 50 128 50 C160 50 190 70 190 122 L192 172 C170 182 86 182 64 172 Z",
@@ -569,6 +673,25 @@ def bust_body(c, outfit):
             out.append(line(x, 230, x + 2, 256, o["jacket_line"], 2, 'opacity="0.7"'))
         out.append(strap_band((156, 188), (88, 256)))
         out.append(circle(156, 191, 4, "#C9A24A"))
+    elif s == "suit":
+        out += [path("M40 256 C44 204 84 186 128 186 C172 186 212 204 216 256 Z", fill=o["jacket"]),
+                path("M106 186 L128 230 L150 186 Z", fill="#FFFFFF"),
+                path("M110 186 L124 210 L112 220 L100 192 Z", fill="#FFFFFF", extra='stroke="#C9CDD6" stroke-width="1.2"'),
+                path("M146 186 L132 210 L144 220 L156 192 Z", fill="#FFFFFF", extra='stroke="#C9CDD6" stroke-width="1.2"'),
+                path("M100 190 L128 236 L100 256 L84 256 L88 200 Z", fill=o["lapel"]),
+                path("M156 190 L128 236 L156 256 L172 256 L168 200 Z", fill=o["lapel"]),
+                path("M96 200 L120 240", stroke="#47444E", sw=2), path("M160 200 L136 240", stroke="#47444E", sw=2),
+                circle(128, 246, 3, "#C9CDD6")]
+    elif s == "coat":
+        out += [path("M40 256 C44 204 84 186 128 186 C172 186 212 204 216 256 Z", fill=o["jacket"]),
+                path("M104 186 Q128 200 152 186 L150 256 L106 256 Z", fill=o["inner"]),
+                path("M104 186 Q128 202 152 186 Q150 196 128 200 Q106 196 104 186 Z", fill="#E2D8C3"),
+                path("M100 190 L122 236 L106 256 L86 256 L90 200 Z", fill=o["lapel"]),
+                path("M156 190 L134 236 L150 256 L170 256 L166 200 Z", fill=o["lapel"]),
+                path("M96 200 L116 236", stroke=o["jacket_line"], sw=2), path("M160 200 L140 236", stroke=o["jacket_line"], sw=2),
+                circle(162, 232, 4, "#1A2A2B")]
+        for x in range(110, 150, 7):
+            out.append(line(x, 210, x, 256, "#E2D8C3", 1.5, 'opacity="0.8"'))
     elif s == "blazer_dark":
         out += [path("M44 256 C48 206 86 186 128 186 C170 186 208 206 212 256 Z", fill=o["jacket"]),
                 path("M108 186 L128 216 L148 186 Z", fill="#FFFFFF"),
@@ -592,7 +715,9 @@ def bust_body(c, outfit):
     return "\n".join(out)
 
 
-TWEED_DEF = """<pattern id="tweed" width="8" height="8" patternUnits="userSpaceOnUse">
+TWEED_DEF = """<clipPath id="tomiface" clipPathUnits="userSpaceOnUse"><ellipse cx="128" cy="124" rx="54" ry="56"/></clipPath>
+<clipPath id="tomiface34" clipPathUnits="userSpaceOnUse"><ellipse cx="130.4" cy="124" rx="51.6" ry="56"/></clipPath>
+<pattern id="tweed" width="8" height="8" patternUnits="userSpaceOnUse">
 <rect x="1" y="1" width="2" height="1" fill="#FFFFFF" opacity="0.7"/>
 <rect x="5" y="4" width="1" height="2" fill="#C9677F"/>
 <rect x="2" y="6" width="2" height="1" fill="#F6D2DB"/>
@@ -608,7 +733,7 @@ def bust(c, outfit, expr, bg=True):
     parts = [f'<defs>{TWEED_DEF}</defs>']
     if bg:
         parts.append(f'<rect width="256" height="256" fill="{o["bg"]}"/>')
-        parts.append(circle(214 if c["id"] == "mori-mori" else 44, 46, 30, o["bg2"]))
+        parts.append(circle(44 if c["id"] == "mumu" else 214, 46, 30, o["bg2"]))
     # head pieces behind the body
     if c["id"] == "mori-mori":
         parts.append(mori_hair_back())
@@ -616,6 +741,13 @@ def bust(c, outfit, expr, bg=True):
         parts.append(bust_body(c, outfit))
         parts.append(ellipse(128, 122, 50, 56, c["face"]))
         parts.append(mori_bangs())
+    elif c["id"] == "tomi":
+        parts.append(f'<rect x="113" y="160" width="30" height="34" rx="8" fill="{c["skin"]}"/>')
+        parts.append(bust_body(c, outfit))
+        parts.append(ellipse(74, 128, 7, 11, c["skin"]))
+        parts.append(ellipse(182, 128, 7, 11, c["skin"]))
+        parts.append(ellipse(128, 124, 54, 56, c["face"]))
+        parts.append(tomi_hair())
     else:
         parts.append(mumu_bun())
         parts.append(f'<rect x="115" y="160" width="26" height="34" rx="8" fill="{c["skin"]}"/>')
@@ -705,7 +837,7 @@ def arm(c, outfit, sh, el, hd, kind):
     # cuff
     ang = math.atan2(hd[1] - el[1], hd[0] - el[0])
     cx, cy = hd[0] - 10 * math.cos(ang), hd[1] - 10 * math.sin(ang)
-    cuff = o["inner"] if o["style"] in ("blazer", "blazer_dark") else o["jacket_line"]
+    cuff = o["inner"] if o["style"] in ("blazer", "blazer_dark", "suit") else o["jacket_line"]
     if o["style"] == "tweed":
         cuff = "#FFFFFF"
     out.append(line(cx - 9 * math.sin(ang), cy + 9 * math.cos(ang), cx + 9 * math.sin(ang), cy - 9 * math.cos(ang),
@@ -841,6 +973,27 @@ def torso_front(c, outfit):
                 line(200, 272, 200, 398, "#4A4652", 2),
                 circle(204, 300, 3.5, "#B8B8C0"), circle(204, 334, 3.5, "#B8B8C0"),
                 path("M218 268 L234 268 L234 272 L218 272 Z", fill="#8C8A94")]
+    elif s == "suit":
+        out += [path("M182 219 L200 270 L218 219 Z", fill="#FFFFFF"),
+                path("M186 219 L196 244 L186 250 L176 224 Z", fill="#FFFFFF", extra='stroke="#C9CDD6" stroke-width="1.2"'),
+                path("M214 219 L204 244 L214 250 L224 224 Z", fill="#FFFFFF", extra='stroke="#C9CDD6" stroke-width="1.2"'),
+                path("M176 224 L200 280 L186 318 L168 316 L172 232 Z", fill=o["lapel"]),
+                path("M224 224 L200 280 L214 318 L232 316 L228 232 Z", fill=o["lapel"]),
+                line(172, 236, 194, 280, o["jacket_line"], 2), line(228, 236, 206, 280, o["jacket_line"], 2),
+                line(200, 282, 200, 398, o["jacket_line"], 2),
+                circle(204, 330, 3.5, "#3A3740"), line(158, 356, 182, 356, o["jacket_line"], 2),
+                line(218, 356, 242, 356, o["jacket_line"], 2), line(220, 260, 238, 260, o["jacket_line"], 2)]
+    elif s == "coat":
+        out += [path("M146 390 Q200 402 254 390 L258 452 Q200 462 142 452 Z", fill=o["jacket"]),
+                path("M182 220 Q200 236 218 220 L216 262 L184 262 Z", fill=o["inner"]),
+                path("M182 220 Q200 238 218 220 Q216 230 200 234 Q184 230 182 220 Z", fill="#E2D8C3"),
+                path("M178 224 L198 268 L186 300 L168 298 L172 232 Z", fill=o["lapel"]),
+                path("M222 224 L202 268 L214 300 L232 298 L228 232 Z", fill=o["lapel"]),
+                line(200, 268, 202, 458, o["jacket_line"], 2.5),
+                circle(210, 300, 4.5, "#1A2A2B"), circle(210, 344, 4.5, "#1A2A2B"), circle(210, 388, 4.5, "#1A2A2B"),
+                line(158, 380, 180, 380, o["jacket_line"], 2.5), line(220, 380, 242, 380, o["jacket_line"], 2.5)]
+        for x in range(188, 214, 6):
+            out.append(line(x, 236, x, 262, "#E2D8C3", 1.4))
     else:  # tweed
         out.append(path(TORSO, fill="url(#tweed)"))
         out += [path("M180 220 Q200 244 220 220 L222 398 L178 398 Z", fill=o["inner"]),
@@ -911,6 +1064,9 @@ def figure(c, outfit="work", view="front", pose="stand", expr="happy"):
     """A full-body figure as SVG markup in 400x640 space (no <svg> wrapper)."""
     out = []
     headg = head_for_view(c, view, expr)
+    k = BUILD.get(c["id"])
+    if k:
+        headg = f'<g transform="translate(128 0) scale({1/k:.4f} 1) translate(-128 0)">{headg}</g>'
     if view == "front":
         behind, body, front, P = body_front(c, outfit, pose)
         out.append(behind)
@@ -936,7 +1092,10 @@ def figure(c, outfit="work", view="front", pose="stand", expr="happy"):
         out.append(body_side(c, outfit, headg))
     else:
         out.append(body_back(c, outfit, headg))
-    return "\n".join(x for x in out if x)
+    res = "\n".join(x for x in out if x)
+    if k:
+        res = f'<g transform="translate(200 0) scale({k} 1) translate(-200 0)">{res}</g>'
+    return res
 
 
 def body_three_quarter(c, outfit, headg):
@@ -997,6 +1156,11 @@ def body_side(c, outfit, headg):
     elif o["style"] == "sweater":
         out.append(path(tor, fill="url(#knit)", extra='opacity="0.6"'))
         out.append(path("M170 382 L236 382 L238 394 Q204 404 168 394 Z", fill=o["lapel"]))
+    elif o["style"] == "coat":
+        out.append(path("M168 392 L238 392 L242 454 Q204 462 164 454 Z", fill=o["jacket"]))
+        out.append(path("M214 220 Q224 226 228 236 L222 246 L210 228 Z", fill=o["inner"]))
+        out.append(path("M212 224 L226 256 L232 300 L222 300 L208 252 Z", fill=o["lapel"]))
+        out.append(line(232, 300, 240, 456, o["jacket_line"], 2.5))
     elif o["style"] == "blazer":
         out.append(path("M214 220 L230 240 L222 250 Z", fill="#FFFFFF"))
         out.append(path("M214 222 L226 252 L232 300 L222 300 L210 250 Z", fill=o["lapel"]))
@@ -1019,7 +1183,11 @@ def body_back(c, outfit, headg):
     legs = legs_front(c, outfit)
     out.append(legs)
     out.append(path(TORSO, fill=o["jacket"]))
-    if o["style"] == "tweed":
+    if o["style"] == "coat":
+        out.append(path("M146 390 Q200 402 254 390 L258 452 Q200 462 142 452 Z", fill=o["jacket"]))
+        out.append(line(200, 232, 200, 458, o["jacket_line"], 2.5))
+        out.append(path("M180 220 Q200 228 220 220 L218 232 Q200 238 182 232 Z", fill=o["lapel"]))
+    elif o["style"] == "tweed":
         out.append(path(TORSO, fill="url(#tweed)"))
         out.append(path("M146 390 Q200 402 254 390", stroke="#FFFFFF", sw=4, extra='stroke-dasharray="2 2"'))
     elif o["style"] == "sweater":

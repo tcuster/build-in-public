@@ -29,3 +29,35 @@ SAMPLES = [
     dict(char="mumu", outfit="weekend", pose="clipboard", expr="idea", x=500, y=870),
     dict(char="mori-mori", outfit="weekend", pose="thinking", expr="thinking", x=860, y=870)]),
 ]
+
+SAMPLES += [
+  ("team-table-trio", "kitchen-table", "The team table, all three of us", [
+    dict(char="mori-mori", outfit="work", pose="typing", expr="happy", x=520, anchor="desk"),
+    dict(char="tomi", outfit="work", pose="sit", expr="happy", x=800, anchor="desk", scale=1.04),
+    dict(char="mumu", outfit="work", pose="sit", expr="wink", x=1080, anchor="desk")]),
+  ("coffee-chat-trio", "coffee-shop", "Coffee chat, all three", [
+    dict(char="mori-mori", outfit="weekend", pose="coffee", expr="happy", x=360, y=880),
+    dict(char="tomi", outfit="weekend", pose="tea", expr="laughing", x=800, y=890, scale=1.05),
+    dict(char="mumu", outfit="weekend", pose="coffee", expr="laughing", x=1240, y=880)]),
+  ("couch-trio", "living-room", "Movie night on the couch", [
+    dict(char="mori-mori", outfit="weekend", pose="sit", expr="laughing", x=650, anchor="seat", scale=0.86),
+    dict(char="tomi", outfit="weekend", pose="sit-coffee", expr="happy", x=850, anchor="seat", scale=0.9),
+    dict(char="mumu", outfit="weekend", pose="sit", expr="happy", x=1050, anchor="seat", scale=0.86)]),
+  ("rooftop-trio", "rooftop-dusk", "Rooftop wrap-up at dusk", [
+    dict(char="mumu", outfit="weekend", pose="tea", expr="proud", x=420, y=860),
+    dict(char="tomi", outfit="weekend", pose="cheer", expr="excited", x=800, y=870, scale=1.05),
+    dict(char="mori-mori", outfit="weekend", pose="wave", expr="happy", x=1180, y=860)]),
+  ("crosswalk-trio", "city-crosswalk", "Off to a client meeting", [
+    dict(char="mori-mori", outfit="work", pose="laptop", expr="determined", x=440, y=890),
+    dict(char="tomi", outfit="work", pose="point", expr="happy", x=800, y=895, scale=1.05),
+    dict(char="mumu", outfit="work", pose="clipboard", expr="neutral", x=1160, y=890)]),
+  ("park-trio", "park-bench", "Lunch break in the park", [
+    dict(char="mori-mori", outfit="weekend", pose="sit-wave", expr="excited", x=660, anchor="seat", scale=0.86),
+    dict(char="tomi", outfit="weekend", pose="sit", expr="happy", x=800, anchor="seat", scale=0.9),
+    dict(char="mumu", outfit="weekend", pose="sit-coffee", expr="happy", x=940, anchor="seat", scale=0.86)]),
+  ("tomi-presenting", "office-desk", "Thomas walks the team through the plan", [
+    dict(char="mori-mori", outfit="work", pose="typing", expr="thinking", x=620, anchor="desk"),
+    dict(char="tomi", outfit="work", pose="present", expr="happy", x=260, y=895, scale=1.05)]),
+  ("tomi-welcome", "studio-mint", "Welcome from Tomi", [
+    dict(char="tomi", outfit="weekend", pose="wave", expr="happy", x=800, y=820, scale=1.1)]),
+]

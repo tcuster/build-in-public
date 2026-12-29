@@ -81,6 +81,9 @@ def model_sheet(c):
 NOTES = {
     "mori-mori": ["Blunt black bob with full bangs", "Round brown glasses, always on", "Saekdong striped bag strap, left shoulder",
                   "Small leaf: lapel pin at work, sweater at weekends", "Warm peach backgrounds", "Never romantic, always friendly"],
+    "tomi": ["Short dark hair with a little gray", "Thick dark mustache: the signature", "Short, even stubble",
+             "Work (Thomas): black blazer, white shirt, black trousers",
+             "Weekend (Tomi): deep teal coat, cream sweater, khakis", "Broad build, warm friendly smile"],
     "mumu": ["High bun with a silver kanzashi and red bead", "Closed, smiling eyes with a lash flick", "Small silver earrings",
              "Work: black, white and grey, sharp lines", "Weekend: pink tweed with dotted white trim", "Never romantic, always friendly"],
 }
