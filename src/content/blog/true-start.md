@@ -2,7 +2,7 @@
 title: "The True Start"
 description: "Duck around and find out"
 pubDate: "June 09 2026"
-heroImage: "/rubber-ducky.jpg"
+heroImage: "/images/posts/true-start-hero.jpg"
 ---
 
 # This is where it all begins...  

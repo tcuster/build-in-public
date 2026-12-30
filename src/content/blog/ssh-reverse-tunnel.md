@@ -2,7 +2,7 @@
 title: "Gotta learn Reverse SSH tunnel"
 description: "or set up https and a local server for code repos"
 pubDate: "May 31 2026"
-heroImage: "/blog-placeholder-2.jpg"
+heroImage: "/images/posts/ssh-reverse-tunnel-hero.jpg"
 ---
 
 The issue: Some coffee shops have closed ports for their networks. 

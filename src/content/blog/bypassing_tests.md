@@ -2,7 +2,7 @@
 title: "Bypassing Tests"
 description: "`if true`"
 pubDate: "Aug 06 2026"
-heroImage: "/blog-placeholder-5.jpg"
+heroImage: "/images/posts/bypassing-tests-hero.jpg"
 ---
 
 This is more than enough.

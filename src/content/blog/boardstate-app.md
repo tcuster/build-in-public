@@ -2,7 +2,7 @@
 title: "The Beginning of DRI"
 description: "Big (Commander) Deck (sus) Problems"
 pubDate: "Oct 07 2026"
-heroImage: "/rubber-ducky.jpg"
+heroImage: "/images/posts/boardstate-app-hero.jpg"
 ---
 
 # Time flows  

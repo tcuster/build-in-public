@@ -1,8 +1,8 @@
 ---
 title: "A Decent Laid Plan"
-description: "Think before acting. Art: Lion Clan Samurai Tactician Akodo Dagurasu by John Donahue"
+description: "Think before acting."
 pubDate: "June 15 2026"
-heroImage: "/Akodo_Dagurasu_by_John_Donahue.jpg"
+heroImage: "/images/posts/decent-laid-plans-hero.jpg"
 ---
 
 ## Yes, after I began, I made plans  
