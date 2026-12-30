@@ -1,0 +1,84 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import * as L1 from '../../lessons/crosswalk/lesson-1.md';
+import * as L2 from '../../lessons/crosswalk/lesson-2.md';
+import * as L3 from '../../lessons/crosswalk/lesson-3.md';
+import * as L4 from '../../lessons/crosswalk/lesson-4.md';
+
+const lessons = [L1, L2, L3, L4].map((mod, i) => ({
+	id: `lesson-${i + 1}`,
+	title: mod.getHeadings()[0]?.text ?? `Lesson ${i + 1}`,
+	Content: mod.Content,
+}));
+---
+
+<BaseLayout title="Crosswalk lessons" description="A short class on working at one table with two agents.">
+	<article class="lessons">
+		<header id="top">
+			<p class="eyebrow"><a href="/lessons">Lessons</a></p>
+			<h1>Crosswalk lessons</h1>
+			<p class="muted">
+				<em>Prepared by Amamiya-san, December 28 and 30, 2026. Read at your pace; reading ahead is
+				allowed. No homework unless a lesson says "try this."</em>
+			</p>
+			<p>
+				One honest note before we begin: Crosswalk is an independent third-party service, not built
+				into Muse or Meta. These lessons teach what it does for our table — whether it stays is your
+				decision, revisited January 4.
+			</p>
+		</header>
+
+		<nav class="toc" aria-label="Lessons on this page">
+			<h2>Contents</h2>
+			<ol>
+				{lessons.map((l) => <li><a href={`#${l.id}`}>{l.title}</a></li>)}
+			</ol>
+		</nav>
+
+		{
+			lessons.map((l) => (
+				<section id={l.id} class="lesson prose">
+					<l.Content />
+					<p class="to-top"><a href="#top">Back to top ↑</a></p>
+				</section>
+			))
+		}
+	</article>
+</BaseLayout>
+
+<style>
+	.lessons {
+		max-width: 720px;
+	}
+	.lessons h1 {
+		margin: 0 0 16px;
+	}
+	.eyebrow a {
+		text-decoration: none;
+	}
+	.muted {
+		color: var(--text-muted);
+	}
+	.toc {
+		margin: 32px 0;
+		padding: 16px 20px;
+		border: 1px solid var(--border);
+		border-radius: 10px;
+	}
+	.toc h2 {
+		margin: 0 0 8px;
+		font-size: 1.1rem;
+	}
+	.toc ol {
+		margin: 0;
+	}
+	.lesson {
+		padding-top: 24px;
+		border-top: 1px solid var(--border);
+		scroll-margin-top: 80px;
+	}
+	.to-top {
+		margin: 24px 0 32px;
+		font-size: 0.9rem;
+	}
+</style>
