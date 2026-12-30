@@ -2,7 +2,7 @@
 title: "Using TypeScript in MDX"
 description: "I dreamed it was possible"
 pubDate: "May 30 2026"
-heroImage: "/blog-placeholder-5.jpg"
+heroImage: "/images/posts/typescript-x-markdown-hero.jpg"
 ---
 
 I am trying to get this working, but it is not building 
