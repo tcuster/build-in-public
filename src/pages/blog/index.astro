@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PostCard from '../../components/PostCard.astro';
+import Sticker from '../../components/Sticker.astro';
 import { SITE_TITLE } from '../../consts';
 import { getCollection } from 'astro:content';
 
@@ -13,7 +14,7 @@ const [featured, ...rest] = posts;
 <BaseLayout title={`Blog · ${SITE_TITLE}`} description="Notes on software development, side projects and learning in public." wide>
 	<header class="page-header">
 		<p class="eyebrow">Blog</p>
-		<h1>Writing</h1>
+		<h1 class="sticker-heading">Writing <Sticker character="mumu" expression="happy" tone="pink" size={56} tilt={8} /></h1>
 		<p class="lede">Notes on software development, side projects and learning in public.</p>
 	</header>
 

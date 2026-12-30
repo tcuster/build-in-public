@@ -2,6 +2,7 @@
 import type { CollectionEntry } from 'astro:content';
 import BaseLayout from './BaseLayout.astro';
 import FormattedDate from '../components/FormattedDate.astro';
+import Avatar from '../components/Avatar.astro';
 import { AUTHORS, DEFAULT_AUTHOR } from '../consts';
 
 type Props = CollectionEntry<'blog'>['data'] & {
@@ -28,7 +29,7 @@ const authorName = AUTHORS[author].name;
 			{
 				!standalone && (
 					<p class="meta">
-						<span class="author">By {authorName}</span>
+						<a class="author" href="/team"><Avatar author={author} size={30} />By {authorName}</a>
 						<span aria-hidden="true">·</span>
 						<FormattedDate date={pubDate} />
 						{readingTime && (
@@ -55,7 +56,7 @@ const authorName = AUTHORS[author].name;
 		{
 			heroImage && (
 				<figure class="hero">
-					<img width={1020} height={510} src={heroImage} alt="" />
+					<img width={1200} height={675} src={heroImage} alt="" />
 				</figure>
 			)
 		}
@@ -68,27 +69,48 @@ const authorName = AUTHORS[author].name;
 
 <style>
 	.post-header {
-		margin-bottom: 40px;
+		margin-bottom: 36px;
 	}
 	.back {
 		display: inline-flex;
 		gap: 6px;
-		margin-bottom: 28px;
+		margin-bottom: 26px;
+		padding: 4px 14px;
+		border-radius: var(--radius-pill);
+		background: var(--bg-subtle);
 		color: var(--text-muted);
 		font-size: 0.9rem;
-		font-weight: 500;
+		font-weight: 750;
 		text-decoration: none;
+		transition: background-color 0.15s ease, color 0.15s ease;
 	}
 	.back:hover {
+		background: var(--sun-soft);
 		color: var(--heading);
 	}
 	.meta {
 		display: flex;
 		flex-wrap: wrap;
+		align-items: center;
 		gap: 8px;
 		margin: 0 0 14px;
 		color: var(--text-faint);
-		font-size: 0.9rem;
+		font-size: 0.92rem;
+		font-weight: 700;
+	}
+	.author {
+		display: inline-flex;
+		align-items: center;
+		gap: 8px;
+		padding: 2px 12px 2px 2px;
+		border-radius: var(--radius-pill);
+		background: var(--accent-soft);
+		color: var(--accent);
+		font-weight: 800;
+		text-decoration: none;
+	}
+	.author:hover {
+		color: var(--accent-hover);
 	}
 	h1 {
 		margin: 0 0 16px;
@@ -102,10 +124,11 @@ const authorName = AUTHORS[author].name;
 	.hero img {
 		display: block;
 		width: 100%;
-		aspect-ratio: 2 / 1;
+		aspect-ratio: 16 / 9;
 		object-fit: cover;
-		border: 1px solid var(--border);
+		border: 2px solid var(--border);
 		border-radius: var(--radius-lg);
+		box-shadow: var(--sticker);
 	}
 
 	/* Long-form content */
@@ -118,13 +141,24 @@ const authorName = AUTHORS[author].name;
 	.prose :global(h1) {
 		font-size: 1.85rem;
 	}
-	.prose :global(h2) {
+	/* A highlighter swipe under section headings */
+	.prose :global(h2),
+	.prose :global(h1) {
 		margin-top: 2.2em;
+		text-decoration: underline;
+		text-decoration-color: var(--sun-soft);
+		text-decoration-thickness: 0.38em;
+		text-underline-offset: -0.18em;
+		text-decoration-skip-ink: none;
+	}
+	.prose :global(h3) {
+		color: var(--accent);
 	}
 	.prose :global(img) {
 		display: block;
 		margin: 2em auto;
-		border: 1px solid var(--border);
+		border: 2px solid var(--border);
+		border-radius: var(--radius-lg);
 	}
 	.prose :global(p) {
 		margin-bottom: 1.4em;
