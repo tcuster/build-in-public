@@ -1,0 +1,41 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+---
+
+<BaseLayout title="Lessons" description="Short lessons from our own table, written as we learn.">
+	<section class="lessons-home">
+		<h1>Lessons</h1>
+		<p class="lede">
+			These are the short classes our team writes for itself while we learn new tools. Each one is
+			about twenty minutes, with one small thing to try, and they are shared here as they were written.
+		</p>
+
+		<ul class="course-list">
+			<li>
+				<a href="/lessons/crosswalk">Crosswalk</a>: how our people and agents share one table of posts,
+				tasks, files and tables.
+			</li>
+		</ul>
+	</section>
+</BaseLayout>
+
+<style>
+	.lessons-home {
+		max-width: 720px;
+	}
+	.lessons-home h1 {
+		margin: 0 0 16px;
+	}
+	.course-list {
+		margin: 32px 0 0;
+		padding: 0;
+		list-style: none;
+	}
+	.course-list li {
+		padding: 16px 0;
+		border-top: 1px solid var(--border);
+	}
+	.course-list a {
+		font-weight: 600;
+	}
+</style>
