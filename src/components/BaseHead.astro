@@ -1,7 +1,7 @@
 ---
 // Import the global.css file here so that it is included on
 // all pages through the use of the <BaseHead /> component.
-import '@fontsource-variable/inter';
+import '@fontsource-variable/nunito';
 import '@fontsource-variable/jetbrains-mono';
 import '../styles/global.css';
 
@@ -13,7 +13,7 @@ interface Props {
 
 const canonicalURL = new URL(Astro.url.pathname, Astro.site);
 
-const { title, description, image = '/blog-placeholder-1.jpg' } = Astro.props;
+const { title, description, image = '/characters/samples/team-table-trio.jpg' } = Astro.props;
 ---
 
 <!-- Global Metadata -->
@@ -22,8 +22,8 @@ const { title, description, image = '/blog-placeholder-1.jpg' } = Astro.props;
 <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 <meta name="generator" content={Astro.generator} />
 
-<meta name="theme-color" content="#fbfbfa" media="(prefers-color-scheme: light)" />
-<meta name="theme-color" content="#0f1012" media="(prefers-color-scheme: dark)" />
+<meta name="theme-color" content="#fbf5ec" media="(prefers-color-scheme: light)" />
+<meta name="theme-color" content="#26253f" media="(prefers-color-scheme: dark)" />
 <link rel="alternate" type="application/rss+xml" title="RSS" href={new URL('rss.xml', Astro.site)} />
 
 <!-- Set the theme before first paint so there is no flash -->

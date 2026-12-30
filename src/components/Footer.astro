@@ -1,20 +1,34 @@
 ---
 import SocialLinks from './SocialLinks.astro';
+import Avatar from './Avatar.astro';
 const today = new Date();
 ---
 
 <footer class="site-footer">
 	<div class="inner">
-		<p>&copy; {today.getFullYear()} Thomas Custer. All rights reserved.</p>
+		<div class="table">
+			<div class="faces" aria-hidden="true">
+				<Avatar author="thomas" size={34} />
+				<Avatar author="yeon-seo-yeon" size={34} />
+				<Avatar author="amamiya-amu" size={34} />
+			</div>
+			<p>
+				Made at one table by <a href="/team">Thomas, Seo-yeon and Amamiya-san</a>.
+				<br />
+				&copy; {today.getFullYear()} Thomas Custer. All rights reserved.
+			</p>
+		</div>
 		<SocialLinks />
 	</div>
 </footer>
 
 <style>
 	.site-footer {
-		border-top: 1px solid var(--border);
+		margin-top: 24px;
+		border-top: 2px dashed var(--border);
+		background: var(--bg-subtle);
 		color: var(--text-faint);
-		font-size: 0.88rem;
+		font-size: 0.9rem;
 	}
 	.inner {
 		display: flex;
@@ -25,12 +39,28 @@ const today = new Date();
 		margin: 0 auto;
 		padding: 28px var(--gutter);
 	}
+	.table {
+		display: flex;
+		align-items: center;
+		gap: 14px;
+	}
+	.faces {
+		display: flex;
+	}
+	.faces :global(.avatar + .avatar) {
+		margin-left: -10px;
+	}
 	p {
 		margin: 0;
+		line-height: 1.5;
 	}
-	@media (max-width: 520px) {
-		.inner {
-			flex-direction: column-reverse;
+	a {
+		color: var(--text-muted);
+	}
+	@media (max-width: 560px) {
+		.inner,
+		.table {
+			flex-direction: column;
 			text-align: center;
 		}
 	}

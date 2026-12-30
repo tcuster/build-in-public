@@ -1,0 +1,32 @@
+---
+// A round character sticker: one of the kit's bust expressions on a soft colored disc.
+// Files live in public/characters/<character>/expressions/<outfit>/<expression>.svg.
+type Character = 'mori-mori' | 'mumu' | 'tomi';
+
+interface Props {
+	character: Character;
+	expression?: string;
+	outfit?: 'work' | 'weekend';
+	size?: number;
+	/** Disc color: one of the theme's soft tokens. */
+	tone?: 'sun' | 'peach' | 'sage' | 'pink' | 'teal' | 'sky';
+	tilt?: number;
+	class?: string;
+}
+
+const { character, expression = 'happy', outfit = 'weekend', size = 48, tone = 'sun', tilt = -6, class: className } =
+	Astro.props;
+const src = `/characters/${character}/expressions/${outfit}/${expression}.svg`;
+---
+
+<img
+	class:list={['sticker', className]}
+	src={src}
+	alt=""
+	aria-hidden="true"
+	width={size}
+	height={size}
+	loading="lazy"
+	decoding="async"
+	style={`background: var(--${tone}-soft); transform: rotate(${tilt}deg);`}
+/>

@@ -17,12 +17,12 @@ const { title, description, pubDate, heroImage, author } = post.data;
 	{
 		heroImage && (
 			<div class="thumb">
-				<img src={heroImage} alt="" width={720} height={360} loading={featured ? 'eager' : 'lazy'} />
+				<img src={heroImage} alt="" width={720} height={405} loading={featured ? 'eager' : 'lazy'} />
 			</div>
 		)
 	}
 	<div class="body">
-		{featured && <span class="badge">Latest</span>}
+		{featured && <span class="badge"><span aria-hidden="true">✦</span> Latest</span>}
 		<p class="date"><Avatar author={author} size={22} />{AUTHORS[author].name} · <FormattedDate date={pubDate} /></p>
 		<h2 class="title">{title}</h2>
 		{description && <p class="desc">{description}</p>}
@@ -35,24 +35,25 @@ const { title, description, pubDate, heroImage, author } = post.data;
 		display: flex;
 		flex-direction: column;
 		overflow: hidden;
-		border: 1px solid var(--border);
+		border: 2px solid var(--border);
 		border-radius: var(--radius-lg);
 		background: var(--bg-elevated);
 		color: inherit;
+		font-weight: inherit;
 		text-decoration: none;
-		box-shadow: var(--shadow-sm);
+		box-shadow: var(--sticker);
 		transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
 	}
 	.card:hover {
-		transform: translateY(-2px);
+		transform: translateY(-4px) rotate(-0.4deg);
 		border-color: var(--border-strong);
-		box-shadow: var(--shadow-md);
+		box-shadow: 0 8px 0 var(--border-strong);
 		color: inherit;
 	}
 	.thumb {
-		aspect-ratio: 2 / 1;
+		aspect-ratio: 16 / 9;
 		overflow: hidden;
-		border-bottom: 1px solid var(--border);
+		border-bottom: 2px solid var(--border);
 		background: var(--bg-subtle);
 	}
 	.thumb img {
@@ -64,48 +65,58 @@ const { title, description, pubDate, heroImage, author } = post.data;
 		transition: transform 0.4s ease;
 	}
 	.card:hover .thumb img {
-		transform: scale(1.03);
+		transform: scale(1.04);
 	}
 	.body {
 		display: flex;
 		flex: 1;
 		flex-direction: column;
-		padding: 20px 22px 22px;
+		padding: 18px 22px 22px;
 	}
 	.date {
 		display: flex;
 		align-items: center;
 		gap: 8px;
-		margin: 0 0 6px;
+		margin: 0 0 8px;
 		color: var(--text-faint);
-		font-size: 0.82rem;
+		font-size: 0.84rem;
+		font-weight: 700;
 	}
 	.title {
 		margin: 0 0 8px;
-		font-size: 1.15rem;
-		line-height: 1.35;
+		font-size: 1.18rem;
+		line-height: 1.32;
 	}
 	.desc {
 		margin: 0 0 18px;
 		color: var(--text-muted);
-		font-size: 0.95rem;
+		font-size: 0.96rem;
 		line-height: 1.55;
 	}
 	.more {
+		align-self: flex-start;
 		margin-top: auto;
+		padding: 4px 14px;
+		border-radius: var(--radius-pill);
+		background: var(--accent-soft);
 		color: var(--accent);
-		font-size: 0.88rem;
-		font-weight: 550;
+		font-size: 0.86rem;
+		font-weight: 800;
+		transition: background-color 0.15s ease, color 0.15s ease;
+	}
+	.card:hover .more {
+		background: var(--accent);
+		color: var(--accent-contrast);
 	}
 	.badge {
 		align-self: flex-start;
 		margin-bottom: 14px;
-		padding: 3px 10px;
-		border-radius: 999px;
-		background: var(--accent-soft);
-		color: var(--accent);
-		font-size: 0.75rem;
-		font-weight: 600;
+		padding: 3px 12px;
+		border-radius: var(--radius-pill);
+		background: var(--sun-soft);
+		color: var(--heading);
+		font-size: 0.78rem;
+		font-weight: 800;
 		letter-spacing: 0.02em;
 	}
 
@@ -113,21 +124,20 @@ const { title, description, pubDate, heroImage, author } = post.data;
 	@media (min-width: 760px) {
 		.featured {
 			display: grid;
-			grid-template-columns: 1.25fr 1fr;
+			grid-template-columns: 1.3fr 1fr;
 		}
 		.featured .thumb {
-			aspect-ratio: auto;
-			min-height: 320px;
+			aspect-ratio: 16 / 9;
+			align-self: center;
 			border-bottom: 0;
-			border-right: 1px solid var(--border);
+			border-right: 2px solid var(--border);
 		}
 		.featured .body {
 			justify-content: center;
-			padding: 36px 40px;
+			padding: 32px 36px;
 		}
 		.featured .title {
-			font-size: 1.75rem;
-			letter-spacing: -0.02em;
+			font-size: 1.7rem;
 			line-height: 1.2;
 		}
 		.featured .desc {

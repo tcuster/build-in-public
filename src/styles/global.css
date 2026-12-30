@@ -1,5 +1,9 @@
 /*
-  Site theme.
+  Site theme: "Sunny Table".
+  Colors come from the hero images and the character kits: warm cream walls, wood tables,
+  sky-blue windows, and our outfit colors (Mori Mori's peach and sage, Mumu's pink, Tomi's teal).
+  Dark mode is the cozy night desk from the kits. See design/theme/README.md.
+
   All colors are tokens on :root; dark mode redefines them under [data-theme="dark"].
   The theme is chosen by the inline script in BaseHead.astro (saved choice, else OS setting).
 */
@@ -8,70 +12,97 @@
 	color-scheme: light;
 
 	/* Surfaces */
-	--bg: #fbfbfa;
-	--bg-elevated: #ffffff;
-	--bg-subtle: #f3f3f1;
-	--border: #e6e6e3;
-	--border-strong: #d4d4d0;
+	--bg: #fbf5ec;
+	--bg-elevated: #fffdf9;
+	--bg-subtle: #f4eadb;
+	--border: #eadfcf;
+	--border-strong: #dccbb4;
 
 	/* Text */
-	--text: #1c1c1f;
-	--text-muted: #5f5f66;
-	--text-faint: #8a8a92;
-	--heading: #0e0e10;
+	--text: #3a3446;
+	--text-muted: #685b6c;
+	--text-faint: #766877;
+	--heading: #2b2233;
 
-	/* Accent */
-	--accent: #3b5bdb;
-	--accent-hover: #2f4ac0;
-	--accent-soft: rgba(59, 91, 219, 0.09);
+	/* Accent: Mumu's pink, deepened for text */
+	--accent: #ad3f65;
+	--accent-hover: #8f3253;
+	--accent-soft: rgba(232, 139, 166, 0.2);
 	--accent-contrast: #ffffff;
 
-	/* Code */
-	--code-bg: #f3f3f1;
-	--code-text: #b42d5a;
+	/* Friends of the accent, one per teammate plus the sun */
+	--teal: #1f5c5e;
+	--teal-soft: #e0eeec;
+	--peach-soft: #fbe3d6;
+	--sage-soft: #e4f0df;
+	--pink-soft: #f7e3e8;
+	--sky-soft: #e3eef7;
+	--sun: #f2c14e;
+	--sun-soft: #fff1c9;
+	--wood: #b07a4f;
 
-	/* Effects */
-	--shadow-sm: 0 1px 2px rgba(16, 16, 20, 0.05);
-	--shadow-md: 0 1px 2px rgba(16, 16, 20, 0.04), 0 8px 24px -6px rgba(16, 16, 20, 0.1);
-	--header-bg: rgba(251, 251, 250, 0.82);
+	/* Code */
+	--code-bg: #f6eee3;
+	--code-text: #8f3253;
+
+	/* Effects: soft, warm shadows and a flat "sticker" edge */
+	--shadow-sm: 0 2px 0 rgba(140, 106, 85, 0.12);
+	--shadow-md: 0 3px 0 rgba(140, 106, 85, 0.12), 0 14px 30px -12px rgba(140, 106, 85, 0.35);
+	--sticker: 0 4px 0 var(--border-strong);
+	--header-bg: rgba(251, 245, 236, 0.86);
+	--glow: radial-gradient(900px 420px at 88% -120px, rgba(255, 224, 138, 0.38), transparent 70%);
 
 	/* Type */
-	--font-sans: "Inter Variable", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+	--font-sans: "Nunito Variable", ui-rounded, "Hiragino Maru Gothic ProN", "Arial Rounded MT Bold", ui-sans-serif,
+		system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 	--font-mono: "JetBrains Mono Variable", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 
 	/* Layout */
-	--content-width: 680px;
-	--wide-width: 1040px;
+	--content-width: 700px;
+	--wide-width: 1080px;
 	--gutter: clamp(16px, 4vw, 32px);
-	--radius: 10px;
-	--radius-lg: 14px;
+	--radius: 14px;
+	--radius-lg: 26px;
+	--radius-pill: 999px;
 }
 
 :root[data-theme="dark"] {
 	color-scheme: dark;
 
-	--bg: #0f1012;
-	--bg-elevated: #16171a;
-	--bg-subtle: #1b1c20;
-	--border: #26272c;
-	--border-strong: #34353b;
+	--bg: #26253f;
+	--bg-elevated: #312f4f;
+	--bg-subtle: #3b3a5c;
+	--border: #45436a;
+	--border-strong: #5a5878;
 
-	--text: #d9d9de;
-	--text-muted: #9a9aa3;
-	--text-faint: #6d6d76;
-	--heading: #f4f4f6;
+	--text: #ece6f2;
+	--text-muted: #bdb4cc;
+	--text-faint: #a298b4;
+	--heading: #fff7ee;
 
-	--accent: #8ea2ff;
-	--accent-hover: #aebcff;
-	--accent-soft: rgba(142, 162, 255, 0.12);
-	--accent-contrast: #0f1012;
+	--accent: #f4a3bc;
+	--accent-hover: #f8c1d2;
+	--accent-soft: rgba(244, 163, 188, 0.16);
+	--accent-contrast: #26253f;
 
-	--code-bg: #1b1c20;
-	--code-text: #f19bb8;
+	--teal: #86cfc6;
+	--teal-soft: #2e4a55;
+	--peach-soft: #4a3a4a;
+	--sage-soft: #34474a;
+	--pink-soft: #4a3552;
+	--sky-soft: #33395e;
+	--sun: #ffd98a;
+	--sun-soft: #4b4253;
+	--wood: #c9a27e;
 
-	--shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
-	--shadow-md: 0 1px 2px rgba(0, 0, 0, 0.3), 0 10px 30px -8px rgba(0, 0, 0, 0.55);
-	--header-bg: rgba(15, 16, 18, 0.78);
+	--code-bg: #2e2d48;
+	--code-text: #f4a3bc;
+
+	--shadow-sm: 0 2px 0 rgba(0, 0, 0, 0.25);
+	--shadow-md: 0 3px 0 rgba(0, 0, 0, 0.25), 0 16px 34px -14px rgba(0, 0, 0, 0.6);
+	--sticker: 0 4px 0 #1c1b30;
+	--header-bg: rgba(38, 37, 63, 0.86);
+	--glow: radial-gradient(900px 420px at 88% -120px, rgba(255, 201, 120, 0.14), transparent 70%);
 }
 
 /* ---------- Base ---------- */
@@ -85,7 +116,7 @@
 html {
 	-webkit-text-size-adjust: 100%;
 	text-size-adjust: 100%;
-	scroll-padding-top: 80px;
+	scroll-padding-top: 88px;
 }
 
 body {
@@ -93,12 +124,12 @@ body {
 	min-height: 100vh;
 	display: flex;
 	flex-direction: column;
-	background: var(--bg);
+	background: var(--glow), var(--bg);
+	background-repeat: no-repeat;
 	color: var(--text);
 	font-family: var(--font-sans);
-	font-size: 17px;
-	line-height: 1.7;
-	font-feature-settings: "cv11", "ss01";
+	font-size: 17.5px;
+	line-height: 1.72;
 	-webkit-font-smoothing: antialiased;
 	-moz-osx-font-smoothing: grayscale;
 	overflow-wrap: break-word;
@@ -110,7 +141,7 @@ main {
 	width: 100%;
 	max-width: calc(var(--content-width) + var(--gutter) * 2);
 	margin: 0 auto;
-	padding: clamp(40px, 7vw, 72px) var(--gutter) 80px;
+	padding: clamp(36px, 6vw, 64px) var(--gutter) 88px;
 }
 
 main.wide {
@@ -118,14 +149,14 @@ main.wide {
 }
 
 ::selection {
-	background: var(--accent-soft);
+	background: var(--sun-soft);
 	color: var(--heading);
 }
 
 :focus-visible {
-	outline: 2px solid var(--accent);
+	outline: 3px solid var(--accent);
 	outline-offset: 3px;
-	border-radius: 4px;
+	border-radius: 8px;
 }
 
 /* ---------- Typography ---------- */
@@ -138,20 +169,18 @@ h5,
 h6 {
 	margin: 2em 0 0.6em;
 	color: var(--heading);
-	font-weight: 650;
-	line-height: 1.25;
-	letter-spacing: -0.015em;
+	font-weight: 800;
+	line-height: 1.22;
+	letter-spacing: -0.01em;
 }
 
 h1 {
-	font-size: clamp(2rem, 1.4rem + 2.4vw, 2.75rem);
-	font-weight: 700;
-	letter-spacing: -0.03em;
-	line-height: 1.1;
+	font-size: clamp(2.05rem, 1.4rem + 2.6vw, 2.9rem);
+	font-weight: 900;
+	line-height: 1.12;
 }
 h2 {
 	font-size: 1.6rem;
-	letter-spacing: -0.02em;
 }
 h3 {
 	font-size: 1.3rem;
@@ -170,16 +199,17 @@ p {
 
 strong,
 b {
-	font-weight: 650;
+	font-weight: 800;
 	color: var(--heading);
 }
 
 a {
 	color: var(--accent);
+	font-weight: 650;
 	text-decoration: underline;
 	text-decoration-color: color-mix(in srgb, var(--accent) 35%, transparent);
-	text-decoration-thickness: 1px;
-	text-underline-offset: 3px;
+	text-decoration-thickness: 2px;
+	text-underline-offset: 4px;
 	transition: color 0.15s ease, text-decoration-color 0.15s ease;
 }
 a:hover {
@@ -196,24 +226,26 @@ li {
 	margin: 0.3em 0;
 }
 li::marker {
-	color: var(--text-faint);
+	color: var(--accent);
 }
 
 blockquote {
 	margin: 1.75em 0;
-	padding: 0.25em 0 0.25em 1.25em;
-	border-left: 3px solid var(--accent);
-	color: var(--text-muted);
-	font-style: italic;
+	padding: 1em 1.25em;
+	border: 2px solid var(--border);
+	border-radius: var(--radius-lg) var(--radius-lg) var(--radius-lg) 6px;
+	background: var(--peach-soft);
+	color: var(--text);
 }
 blockquote p:last-child {
 	margin-bottom: 0;
 }
 
 hr {
-	margin: 3em 0;
+	margin: 3em auto;
+	width: 120px;
 	border: none;
-	border-top: 1px solid var(--border);
+	border-top: 4px dotted var(--border-strong);
 }
 
 img {
@@ -225,18 +257,26 @@ img {
 table {
 	width: 100%;
 	margin: 1.75em 0;
-	border-collapse: collapse;
+	border-collapse: separate;
+	border-spacing: 0;
+	overflow: hidden;
+	border: 2px solid var(--border);
+	border-radius: var(--radius);
 	font-size: 0.95em;
 }
 th,
 td {
-	padding: 0.6em 0.8em;
+	padding: 0.6em 0.9em;
 	border-bottom: 1px solid var(--border);
 	text-align: left;
 }
+tr:last-child td {
+	border-bottom: 0;
+}
 th {
+	background: var(--bg-subtle);
 	color: var(--heading);
-	font-weight: 600;
+	font-weight: 800;
 }
 
 /* ---------- Code ---------- */
@@ -249,32 +289,34 @@ pre {
 }
 
 :not(pre) > code {
-	padding: 0.15em 0.4em;
-	border-radius: 5px;
+	padding: 0.15em 0.5em;
+	border-radius: var(--radius-pill);
 	background: var(--code-bg);
 	border: 1px solid var(--border);
 	color: var(--code-text);
-	font-size: 0.85em;
+	font-size: 0.84em;
 }
 
 pre {
 	margin: 1.75em 0;
-	padding: 1.1em 1.25em;
+	padding: 1.1em 1.35em;
 	overflow-x: auto;
-	border: 1px solid var(--border);
-	border-radius: var(--radius);
+	border: 2px solid var(--border);
+	border-radius: var(--radius-lg);
 	line-height: 1.6;
 	background: var(--code-bg);
+	box-shadow: var(--shadow-sm);
 }
 pre > code {
 	all: unset;
 }
 
-/* Shiki dual themes (configured in astro.config.mjs) */
-:root[data-theme="dark"] .astro-code,
+/* Shiki dual themes (configured in astro.config.mjs). Blocks sit on the site's own code color. */
+.astro-code {
+	background-color: var(--code-bg) !important;
+}
 :root[data-theme="dark"] .astro-code span {
 	color: var(--shiki-dark) !important;
-	background-color: var(--shiki-dark-bg) !important;
 	font-style: var(--shiki-dark-font-style) !important;
 	font-weight: var(--shiki-dark-font-weight) !important;
 }
@@ -288,21 +330,86 @@ textarea {
 	width: 100%;
 }
 
-/* ---------- Utilities ---------- */
+/* ---------- Shared pieces ---------- */
 
+/* A small pill label above a heading */
 .eyebrow {
-	margin: 0 0 0.75rem;
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	margin: 0 0 0.9rem;
+	padding: 3px 12px;
+	border-radius: var(--radius-pill);
+	background: var(--accent-soft);
 	color: var(--accent);
 	font-size: 0.8rem;
-	font-weight: 600;
-	letter-spacing: 0.08em;
+	font-weight: 800;
+	letter-spacing: 0.06em;
 	text-transform: uppercase;
+}
+.eyebrow a {
+	color: inherit;
+	text-decoration: none;
 }
 
 .lede {
 	color: var(--text-muted);
 	font-size: 1.15rem;
 	line-height: 1.6;
+}
+
+/* Rounded buttons with a pressable sticker edge */
+.btn {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+	padding: 10px 20px;
+	border: 2px solid var(--border-strong);
+	border-radius: var(--radius-pill);
+	background: var(--bg-elevated);
+	box-shadow: var(--sticker);
+	color: var(--heading);
+	font-size: 0.95rem;
+	font-weight: 800;
+	text-decoration: none;
+	overflow-wrap: anywhere;
+	transition: transform 0.12s ease, box-shadow 0.12s ease, background-color 0.15s ease;
+}
+.btn:hover {
+	transform: translateY(-2px);
+	color: var(--heading);
+	box-shadow: 0 6px 0 var(--border-strong);
+}
+.btn:active {
+	transform: translateY(2px);
+	box-shadow: 0 1px 0 var(--border-strong);
+}
+.btn.primary {
+	border-color: var(--accent-hover);
+	background: var(--accent);
+	box-shadow: 0 4px 0 var(--accent-hover);
+	color: var(--accent-contrast);
+}
+.btn.primary:hover {
+	color: var(--accent-contrast);
+	box-shadow: 0 6px 0 var(--accent-hover);
+}
+
+/* A section heading with a little character sticker beside it */
+.sticker-heading {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+}
+.sticker {
+	flex: none;
+	width: 48px;
+	height: 48px;
+	border-radius: 50%;
+	border: 3px solid var(--bg-elevated);
+	background: var(--sun-soft);
+	box-shadow: var(--shadow-sm);
+	transform: rotate(-6deg);
 }
 
 .sr-only {
